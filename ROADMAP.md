@@ -9,7 +9,6 @@ Repo: https://github.com/tormigit/seljebackup
 Prod: https://wordpress.org/plugins/seljebackup/
 
 ## Now
-- [ ] Publish as a fresh public GitHub repo (old private repo renamed to -archive)
 
 ## Next
 
@@ -31,6 +30,7 @@ Prod: https://wordpress.org/plugins/seljebackup/
 - [ ] Incremental backups, multisite
 
 ## Done
+- [x] Public on GitHub under MIT, fresh history (old private history in the -archive repo)
 - [x] Ready for public GitHub: Buy Me a Coffee link, neutral sTimeFlow wording, clean ignore list
 - [x] Released on WordPress.org (screenshots, banner and icon in `MYIMAGES/`)
 - [x] Plugin skeleton, admin pages, settings, i18n, build zip
@@ -59,3 +59,5 @@ plain-language errors with a fix · standard files · secure by default (sodium/
   adapters, per-storage retention, pre-flight checks.
 - **Improvements over both:** GCM/sodium instead of CBC, Google `drive.file` scope, append-only ZIP64 writer, output files
   truncated to last committed size before resuming.
+
+Public repo: commits must use the GitHub noreply address (set in this repo's git config), never the Gmail address. Full old history: private `-archive` repo.
