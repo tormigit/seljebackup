@@ -1,3 +1,5 @@
+- [x] Database backup — chunked, resumable, crash-safe (verified by import + CHECKSUM TABLE)
+- [x] Files backup — own streaming ZIP64 writer, resumes mid-file
 - [x] Background job engine (loopback + WP-Cron + browser + cron URL, lock, crash recovery) — verified on a hostile config
 - [x] Backup list, download, delete, retention · scheduling · email notifications · basic pre-flight check
 - [x] "What takes up space?" panel · lazy loading · low-impact mode

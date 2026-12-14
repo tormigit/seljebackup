@@ -2,14 +2,13 @@
 
 Stage: Paused
 Health: yellow
-Version: 0.9.0
+Version: 0.9.1
 Summary: WordPress backup plugin (database + files, on demand or scheduled, to the server and/or cloud storage), controllable from an external dashboard. Design goal: Duplicator's reliability, a much simpler UI.
 Run: `scripts/build.ps1` builds the plugin zip into `dist/`; install it on a WordPress site (Local)
 Repo: https://github.com/tormigit/seljebackup
 Prod: https://wordpress.org/plugins/seljebackup/
 
 ## Now
-- [ ] Release 0.9.1 on WordPress.org: push to GitHub, copy to SVN trunk, tag 0.9.1 (built and committed locally; tested up to WP 7.2, MIT, Buy Me a Coffee, Skrivline link removed)
 
 ## Next
 
@@ -31,12 +30,11 @@ Prod: https://wordpress.org/plugins/seljebackup/
 - [ ] Incremental backups, multisite
 
 ## Done
+- [x] Released 0.9.1 on WordPress.org: tested up to WP 7.2, MIT, Buy Me a Coffee, Skrivline link removed
 - [x] Public on GitHub under MIT, fresh history (old private history in the -archive repo)
 - [x] Ready for public GitHub: Buy Me a Coffee link, neutral sTimeFlow wording, clean ignore list
 - [x] Released on WordPress.org (screenshots, banner and icon in `MYIMAGES/`)
 - [x] Plugin skeleton, admin pages, settings, i18n, build zip
-- [x] Database backup — chunked, resumable, crash-safe (verified by import + CHECKSUM TABLE)
-- [x] Files backup — own streaming ZIP64 writer, resumes mid-file
 
 ## Notes
 Slug `seljebackup`, text domain `seljebackup`, PHP prefix `SWPB_`, REST namespace `seljebackup/v1`.
