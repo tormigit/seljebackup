@@ -9,6 +9,7 @@ Repo: https://github.com/tormigit/seljebackup
 Prod: https://wordpress.org/plugins/seljebackup/
 
 ## Now
+- [ ] Release 0.9.1 on WordPress.org: push to GitHub, copy to SVN trunk, tag 0.9.1 (built and committed locally; tested up to WP 7.2, MIT, Buy Me a Coffee, Skrivline link removed)
 
 ## Next
 

@@ -3,9 +3,9 @@ Contributors: seljenes
 Tags: backup, database backup, google drive, onedrive, s3
 Donate link: https://buymeacoffee.com/seljesoft
 Requires at least: 6.2
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 0.9.0
+Stable tag: 0.9.1
 License: MIT
 License URI: https://opensource.org/licenses/MIT
 
@@ -382,6 +382,13 @@ The plugin is translation-ready. A Norwegian Bokmål (`nb_NO`) translation is pl
 
 == Changelog ==
 
+= 0.9.1 =
+
+- Tested up to WordPress 7.2
+- License changed to MIT (a permissive, GPL-compatible license)
+- Donate button and donate link now go to Buy Me a Coffee (buymeacoffee.com/seljesoft)
+- Admin sidebar: sTimeFlow is now described as a timeline builder; removed the skrivline link (the app has closed)
+
 = 0.9.0 =
 
 - First version: database + files backups as two standard files, schedules, retention, Google Drive, OneDrive, Dropbox, S3-compatible and FTP storage, remote API with API key / connection string, webhook, cron URL, email notifications, system check
@@ -394,6 +401,10 @@ The plugin is translation-ready. A Norwegian Bokmål (`nb_NO`) translation is pl
 - Security: wp-config.php is backed up without its authentication keys and salts, and the database backup leaves out keys and salts stored in the database, so they never leave the server
 
 == Upgrade Notice ==
+
+= 0.9.1 =
+
+WordPress 7.2 compatibility, MIT license, new donate link and updated admin sidebar links. No database changes required.
 
 = 0.9.0 =
 

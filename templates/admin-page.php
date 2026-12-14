@@ -83,7 +83,6 @@ $swpb_admin = $swpb_view['admin'];
         <ul class="svf-doc-links">
           <li><a href="https://play.google.com/store/apps/details?id=no.league4friends.app" target="_blank" rel="noopener noreferrer"><?php echo esc_html__('Leagues 4 Friends - Run any league or tournament with your friends or foes', 'seljebackup'); ?></a></li>
           <li><a href="https://stimeflow.org" target="_blank" rel="noopener noreferrer"><?php echo esc_html__('sTimeFlow - timeline builder', 'seljebackup'); ?></a></li>
-          <li><a href="https://skrivline.com" target="_blank" rel="noopener noreferrer"><?php echo esc_html__('skrivline - your notetaking app', 'seljebackup'); ?></a></li>
         </ul>
 
         <h4 class="swpb-sidebar-heading"><?php echo esc_html__('Contact', 'seljebackup'); ?></h4>

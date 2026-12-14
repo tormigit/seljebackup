@@ -3,7 +3,7 @@
  * Plugin Name: seljeBackup
  * Plugin URI: https://wordpress.org/plugins/seljebackup/
  * Description: Simple, reliable backups of your WordPress database and files — on demand or on a schedule — to this server, Google Drive, OneDrive, Dropbox, S3-compatible storage or FTP.
- * Version: 0.9.0
+ * Version: 0.9.1
  * Requires at least: 6.2
  * Requires PHP: 7.4
  * Text Domain: seljebackup
@@ -17,7 +17,7 @@ if (!defined('ABSPATH')) {
     exit;
 }
 
-define('SWPB_PLUGIN_VERSION', '0.9.0');
+define('SWPB_PLUGIN_VERSION', '0.9.1');
 define('SWPB_PLUGIN_FILE', __FILE__);
 define('SWPB_PLUGIN_DIR', plugin_dir_path(__FILE__));
 define('SWPB_PLUGIN_URL', plugin_dir_url(__FILE__));
