@@ -1,0 +1,6 @@
+dist/
+vendor/
+languages/*.mo
+prepwork/
+.claude/
+MYIMAGES/

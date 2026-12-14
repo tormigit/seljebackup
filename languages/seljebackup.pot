@@ -1,0 +1,2140 @@
+# Copyright (C) 2026 Tormod Seljenes
+# This file is distributed under the MIT license.
+msgid ""
+msgstr ""
+"Project-Id-Version: seljeBackup 0.9.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/seljebackup\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-09-28T17:46:34+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: seljebackup\n"
+
+#. Plugin Name of the plugin
+#: seljebackup.php
+#: templates/admin-page.php:33
+msgid "seljeBackup"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: seljebackup.php
+msgid "https://wordpress.org/plugins/seljebackup/"
+msgstr ""
+
+#. Description of the plugin
+#: seljebackup.php
+msgid "Simple, reliable backups of your WordPress database and files — on demand or on a schedule — to this server, Google Drive, OneDrive, Dropbox, S3-compatible storage or FTP."
+msgstr ""
+
+#. Author of the plugin
+#: seljebackup.php
+msgid "Tormod Seljenes"
+msgstr ""
+
+#. Author URI of the plugin
+#: seljebackup.php
+msgid "https://seljenes.no"
+msgstr ""
+
+#: includes/class-swpb-admin.php:54
+#: templates/tab-remote.php:31
+#: templates/tab-remote.php:36
+#: templates/tab-remote.php:41
+#: templates/tab-remote.php:104
+#: templates/tab-remote.php:115
+#: templates/tab-storage.php:152
+msgid "Copy"
+msgstr ""
+
+#: includes/class-swpb-admin.php:55
+msgid "Copied"
+msgstr ""
+
+#: includes/class-swpb-admin.php:56
+msgid "Starting backup…"
+msgstr ""
+
+#: includes/class-swpb-admin.php:57
+msgid "Testing…"
+msgstr ""
+
+#: includes/class-swpb-admin.php:58
+msgid "Cancel the running backup?"
+msgstr ""
+
+#: includes/class-swpb-admin.php:59
+#: includes/engine/class-swpb-runner.php:743
+msgid "Backup finished successfully."
+msgstr ""
+
+#: includes/class-swpb-admin.php:60
+msgid "Backup finished with warnings:"
+msgstr ""
+
+#: includes/class-swpb-admin.php:61
+msgid "Backup failed:"
+msgstr ""
+
+#: includes/class-swpb-admin.php:62
+#: includes/engine/class-swpb-runner.php:769
+msgid "Backup cancelled."
+msgstr ""
+
+#: includes/class-swpb-admin.php:63
+msgid "View backups"
+msgstr ""
+
+#: includes/class-swpb-admin.php:64
+msgid "Request failed. Please reload the page and try again."
+msgstr ""
+
+#: includes/class-swpb-admin.php:65
+msgid "Your host blocks background processing, so the backup only continues while this page is open."
+msgstr ""
+
+#: includes/class-swpb-admin.php:66
+msgid "(short pause — low-impact mode)"
+msgstr ""
+
+#. translators: 1: number of files, 2: size
+#: includes/class-swpb-admin.php:70
+#, php-format
+msgid "Analyzing… %1$s files, %2$s so far"
+msgstr ""
+
+#. translators: %s: date and time
+#: includes/class-swpb-admin.php:72
+#, php-format
+msgid "Last analyzed: %s"
+msgstr ""
+
+#: includes/class-swpb-admin.php:73
+msgid "Analyze again"
+msgstr ""
+
+#: includes/class-swpb-admin.php:74
+msgid "Site folder"
+msgstr ""
+
+#: includes/class-swpb-admin.php:75
+msgid "Goes into the files backup"
+msgstr ""
+
+#: includes/class-swpb-admin.php:76
+msgid "before compression"
+msgstr ""
+
+#: includes/class-swpb-admin.php:77
+#: templates/tab-backups.php:70
+#: templates/tab-settings.php:108
+msgid "Database"
+msgstr ""
+
+#. translators: %s: number of files
+#: includes/class-swpb-admin.php:79
+#, php-format
+msgid "%s files"
+msgstr ""
+
+#: includes/class-swpb-admin.php:80
+msgid "1 file"
+msgstr ""
+
+#: includes/class-swpb-admin.php:81
+msgid "Tips"
+msgstr ""
+
+#: includes/class-swpb-admin.php:82
+msgid "Folders"
+msgstr ""
+
+#: includes/class-swpb-admin.php:83
+msgid "Largest files"
+msgstr ""
+
+#: includes/class-swpb-admin.php:84
+msgid "Largest database tables"
+msgstr ""
+
+#. translators: %s: number of rows
+#: includes/class-swpb-admin.php:86
+#, php-format
+msgid "%s rows"
+msgstr ""
+
+#: includes/class-swpb-admin.php:87
+msgid "(files directly in this folder)"
+msgstr ""
+
+#: includes/class-swpb-admin.php:88
+msgid "Skip in backups"
+msgstr ""
+
+#: includes/class-swpb-admin.php:89
+msgid "Include again"
+msgstr ""
+
+#: includes/class-swpb-admin.php:90
+msgid "In backups"
+msgstr ""
+
+#: includes/class-swpb-admin.php:92
+msgid "seljeBackup's own backups — never included"
+msgstr ""
+
+#: includes/class-swpb-admin.php:93
+msgid "Skipped automatically (cache / other backups / logs)"
+msgstr ""
+
+#: includes/class-swpb-admin.php:94
+msgid "Skipped (developer folder)"
+msgstr ""
+
+#: includes/class-swpb-admin.php:95
+msgid "Skipped by you"
+msgstr ""
+
+#: includes/class-swpb-admin.php:96
+msgid "WordPress core — not needed, it can be downloaded again"
+msgstr ""
+
+#: includes/class-swpb-admin.php:97
+msgid "Not included (outside wp-content — see Settings → Files)"
+msgstr ""
+
+#: includes/class-swpb-admin.php:98
+msgid "Not included (not a table of this site)"
+msgstr ""
+
+#: includes/class-swpb-admin.php:99
+msgid "Core table — always included"
+msgstr ""
+
+#: includes/class-swpb-admin.php:101
+msgid "Your media library (uploads) usually cannot be recreated. Skip it in backups anyway?"
+msgstr ""
+
+#: includes/class-swpb-admin.php:102
+msgid "Skip this in future backups?"
+msgstr ""
+
+#: includes/class-swpb-admin.php:103
+msgid "The analysis failed. Please try again."
+msgstr ""
+
+#: includes/class-swpb-admin.php:104
+msgid "Show subfolders"
+msgstr ""
+
+#: includes/class-swpb-admin.php:161
+msgid "Great! Now connect your cloud storage below."
+msgstr ""
+
+#: includes/class-swpb-admin.php:164
+msgid "All set. Backups will run automatically — you can also click \"Back up now\" at any time."
+msgstr ""
+
+#: includes/class-swpb-admin.php:172
+msgid "Settings saved."
+msgstr ""
+
+#: includes/class-swpb-admin.php:184
+msgid "Saved. Now click \"Connect\" to give access to your account."
+msgstr ""
+
+#: includes/class-swpb-admin.php:186
+msgid "Storage saved. Click \"Test connection\" to check it."
+msgstr ""
+
+#: includes/class-swpb-admin.php:193
+msgid "Storage removed. Backups already stored there were not deleted."
+msgstr ""
+
+#: includes/class-swpb-admin.php:209
+msgid "Disconnected."
+msgstr ""
+
+#: includes/class-swpb-admin.php:221
+msgid "New API key created. Copy it now — it will not be shown again."
+msgstr ""
+
+#: includes/class-swpb-admin.php:227
+msgid "API key revoked. Connected dashboards can no longer access this site."
+msgstr ""
+
+#: includes/class-swpb-admin.php:233
+msgid "New cron URL created. Update it in your cron service."
+msgstr ""
+
+#: includes/class-swpb-admin.php:239
+msgid "Webhook saved."
+msgstr ""
+
+#: includes/class-swpb-admin.php:257
+msgid "This backup is still running."
+msgstr ""
+
+#: includes/class-swpb-admin.php:287
+msgid "Backup deleted, but some cloud copies could not be removed: "
+msgstr ""
+
+#: includes/class-swpb-admin.php:289
+msgid "Backup deleted."
+msgstr ""
+
+#: includes/class-swpb-admin.php:300
+msgid "This storage type does not use \"Connect\"."
+msgstr ""
+
+#: includes/class-swpb-admin.php:303
+msgid "Fill in and save the app credentials first."
+msgstr ""
+
+#: includes/class-swpb-admin.php:333
+msgid "The connection attempt expired or was invalid. Please click \"Connect\" again."
+msgstr ""
+
+#. translators: %s: error from the storage provider
+#: includes/class-swpb-admin.php:340
+#, php-format
+msgid "The connection was not completed: %s"
+msgstr ""
+
+#: includes/class-swpb-admin.php:357
+msgid "Connected! Click \"Test connection\" to check that uploads work."
+msgstr ""
+
+#: includes/class-swpb-admin.php:369
+msgid "You are not allowed to download backups."
+msgstr ""
+
+#: includes/class-swpb-admin.php:379
+msgid "This backup file is no longer on the server. It may have been removed by the \"keep\" setting; download it from your cloud storage instead."
+msgstr ""
+
+#: includes/class-swpb-admin.php:439
+msgid "Dashboard"
+msgstr ""
+
+#: includes/class-swpb-admin.php:440
+#: seljebackup.php:53
+#: templates/tab-backups.php:12
+msgid "Backups"
+msgstr ""
+
+#: includes/class-swpb-admin.php:441
+#: templates/tab-storage.php:20
+msgid "Storage"
+msgstr ""
+
+#: includes/class-swpb-admin.php:442
+msgid "Settings"
+msgstr ""
+
+#: includes/class-swpb-admin.php:443
+msgid "Remote access"
+msgstr ""
+
+#. translators: %s: site name
+#: includes/class-swpb-notifier.php:40
+#, php-format
+msgid "[%s] Backup FAILED"
+msgstr ""
+
+#. translators: %s: site name
+#: includes/class-swpb-notifier.php:43
+#, php-format
+msgid "[%s] Backup finished with warnings"
+msgstr ""
+
+#. translators: %s: site name
+#: includes/class-swpb-notifier.php:46
+#, php-format
+msgid "[%s] Backup completed"
+msgstr ""
+
+#. translators: %s: site address
+#: includes/class-swpb-notifier.php:51
+#, php-format
+msgid "Site: %s"
+msgstr ""
+
+#. translators: %s: backup type
+#: includes/class-swpb-notifier.php:53
+#, php-format
+msgid "Backup type: %s"
+msgstr ""
+
+#. translators: %s: date and time
+#: includes/class-swpb-notifier.php:55
+#, php-format
+msgid "Started: %s"
+msgstr ""
+
+#: includes/class-swpb-notifier.php:58
+msgid "What went wrong:"
+msgstr ""
+
+#: includes/class-swpb-notifier.php:63
+msgid "Files:"
+msgstr ""
+
+#: includes/class-swpb-notifier.php:68
+#: templates/tab-backups.php:56
+msgid "failed"
+msgstr ""
+
+#: includes/class-swpb-notifier.php:68
+msgid "uploaded"
+msgstr ""
+
+#: includes/class-swpb-notifier.php:74
+msgid "Warnings:"
+msgstr ""
+
+#: includes/class-swpb-notifier.php:128
+#: templates/tab-dashboard.php:63
+#: templates/tab-settings.php:60
+msgid "Database only"
+msgstr ""
+
+#: includes/class-swpb-notifier.php:130
+#: templates/tab-dashboard.php:64
+#: templates/tab-settings.php:61
+msgid "Files only"
+msgstr ""
+
+#: includes/class-swpb-notifier.php:132
+#: templates/tab-dashboard.php:62
+#: templates/tab-settings.php:59
+msgid "Database + files"
+msgstr ""
+
+#: includes/class-swpb-plugin.php:111
+msgid "Every 5 minutes (seljeBackup)"
+msgstr ""
+
+#: includes/class-swpb-preflight.php:29
+#: includes/class-swpb-preflight.php:30
+msgid "Compression (zlib)"
+msgstr ""
+
+#: includes/class-swpb-preflight.php:29
+#: includes/class-swpb-preflight.php:33
+msgid "Available."
+msgstr ""
+
+#: includes/class-swpb-preflight.php:30
+msgid "The PHP zlib extension is missing. Backups cannot be created until your host enables it."
+msgstr ""
+
+#: includes/class-swpb-preflight.php:33
+#: includes/class-swpb-preflight.php:34
+msgid "Encryption for stored passwords"
+msgstr ""
+
+#: includes/class-swpb-preflight.php:34
+msgid "Neither sodium nor OpenSSL is available, so cloud storage credentials cannot be saved. Local backups still work."
+msgstr ""
+
+#: includes/class-swpb-preflight.php:38
+#: includes/class-swpb-preflight.php:43
+msgid "Backup folder"
+msgstr ""
+
+#. translators: %s: folder path
+#: includes/class-swpb-preflight.php:40
+#, php-format
+msgid "Writable: %s"
+msgstr ""
+
+#. translators: %s: folder path
+#: includes/class-swpb-preflight.php:45
+#, php-format
+msgid "Cannot write to %s. Ask your host to fix the folder permissions."
+msgstr ""
+
+#: includes/class-swpb-preflight.php:52
+#: includes/class-swpb-preflight.php:54
+#: includes/class-swpb-preflight.php:60
+msgid "Free disk space"
+msgstr ""
+
+#: includes/class-swpb-preflight.php:52
+msgid "Could not be measured on this host."
+msgstr ""
+
+#. translators: %s: free disk space
+#: includes/class-swpb-preflight.php:56
+#, php-format
+msgid "Only %s free. Large backups may fail; consider keeping fewer local backups and using cloud storage."
+msgstr ""
+
+#: includes/class-swpb-preflight.php:63
+msgid "Database size"
+msgstr ""
+
+#: includes/class-swpb-preflight.php:67
+#: includes/class-swpb-preflight.php:72
+msgid "PHP time limit"
+msgstr ""
+
+#. translators: %d: seconds
+#: includes/class-swpb-preflight.php:69
+#, php-format
+msgid "%d seconds. Backups still work, but in very small steps."
+msgstr ""
+
+#. translators: %d: seconds
+#: includes/class-swpb-preflight.php:74
+#, php-format
+msgid "%d seconds (backups run in short steps, so this is fine)."
+msgstr ""
+
+#: includes/class-swpb-preflight.php:76
+msgid "Unlimited."
+msgstr ""
+
+#: includes/class-swpb-preflight.php:79
+#: includes/class-swpb-preflight.php:81
+msgid "Scheduled tasks (WP-Cron)"
+msgstr ""
+
+#: includes/class-swpb-preflight.php:79
+msgid "WP-Cron is disabled on this site. Make sure a server cron job calls wp-cron.php, or add the Cron URL from the \"Remote access\" tab to a free cron service."
+msgstr ""
+
+#: includes/class-swpb-preflight.php:81
+msgid "Enabled. On low-traffic sites, adding the Cron URL (Remote access tab) to a cron service makes schedules more punctual."
+msgstr ""
+
+#: includes/class-swpb-preflight.php:85
+msgid "Multisite"
+msgstr ""
+
+#: includes/class-swpb-preflight.php:85
+msgid "Multisite networks are not officially supported yet. The whole network database and files are backed up together."
+msgstr ""
+
+#: includes/class-swpb-preflight.php:89
+msgid "FTP support"
+msgstr ""
+
+#: includes/class-swpb-preflight.php:89
+msgid "The PHP FTP extension is not installed, so FTP storage is unavailable. All other storage types work."
+msgstr ""
+
+#: includes/class-swpb-rest.php:169
+msgid "Missing or invalid API key."
+msgstr ""
+
+#: includes/class-swpb-rest.php:182
+msgid "Invalid cron key."
+msgstr ""
+
+#: includes/class-swpb-rest.php:194
+msgid "Too many failed attempts. Try again in 15 minutes."
+msgstr ""
+
+#: includes/class-swpb-rest.php:229
+msgid "Storage destination not found."
+msgstr ""
+
+#: includes/class-swpb-rest.php:235
+msgid "Fill in the credentials, save, and click \"Connect\" first."
+msgstr ""
+
+#: includes/class-swpb-rest.php:236
+msgid "Fill in all required fields and save first."
+msgstr ""
+
+#: includes/class-swpb-rest.php:276
+msgid "Background processing works. Backups continue even if you close this page."
+msgstr ""
+
+#: includes/class-swpb-rest.php:277
+msgid "This server blocks requests to itself. Backups still work while this page is open, and scheduled backups continue via WP-Cron every 5 minutes. For faster scheduled backups, add the Cron URL (Remote access tab) to a cron service."
+msgstr ""
+
+#: includes/class-swpb-rest.php:400
+#: templates/tab-backups.php:15
+msgid "No backups yet."
+msgstr ""
+
+#: includes/class-swpb-rest.php:405
+msgid "The last backup is older than the schedule suggests."
+msgstr ""
+
+#: includes/class-swpb-rest.php:410
+msgid "Backups are up to date."
+msgstr ""
+
+#. translators: %s: size
+#: includes/class-swpb-size-report.php:290
+#, php-format
+msgid "Other backup plugins keep %s of old backups on this server. seljeBackup already skips them, but they still use disk space — delete them from within that plugin if you no longer need them."
+msgstr ""
+
+#. translators: %s: size
+#: includes/class-swpb-size-report.php:304
+#, php-format
+msgid "seljeBackup's own backups use %s on this server. With cloud storage connected, you can lower \"Keep on this server\" (Settings) to save space."
+msgstr ""
+
+#. translators: 1: folder, 2: size
+#: includes/class-swpb-size-report.php:313
+#, php-format
+msgid "The cache folder %1$s is %2$s. It is skipped in backups; clearing it in your cache plugin frees disk space."
+msgstr ""
+
+#. translators: 1: file, 2: size
+#: includes/class-swpb-size-report.php:324
+#, php-format
+msgid "The log file %1$s is %2$s. It is not needed in backups; turn off WP_DEBUG_LOG when you are not debugging and delete the file."
+msgstr ""
+
+#. translators: %s: number of revisions
+#: includes/class-swpb-size-report.php:334
+#, php-format
+msgid "The database holds %s old post revisions. Adding define('WP_POST_REVISIONS', 10); to wp-config.php limits how many are kept per post from now on."
+msgstr ""
+
+#. translators: %s: number
+#: includes/class-swpb-size-report.php:341
+#, php-format
+msgid "%s expired temporary entries (transients) are still in the database. A database cleanup plugin can remove them safely."
+msgstr ""
+
+#. translators: 1: table name, 2: size
+#: includes/class-swpb-size-report.php:349
+#, php-format
+msgid "The table %1$s (WooCommerce / Action Scheduler logs) is %2$s. You can exclude it from backups below; old entries can be cleaned under Tools → Scheduled Actions."
+msgstr ""
+
+#: includes/class-swpb-size-report.php:358
+msgid "Most of the size is in your media library (uploads). WordPress stores several resized copies of every uploaded image; a media cleanup or image-optimisation plugin can reduce this. Uploads are irreplaceable, so keep them in backups."
+msgstr ""
+
+#: includes/class-swpb-size-report.php:371
+msgid "Invalid path."
+msgstr ""
+
+#: includes/class-swpb-size-report.php:387
+msgid "Invalid table name."
+msgstr ""
+
+#. translators: %s: database error message
+#: includes/engine/class-swpb-db-dumper.php:385
+#, php-format
+msgid "Database error while creating the backup: %s"
+msgstr ""
+
+#: includes/engine/class-swpb-file-scanner.php:120
+#: includes/engine/class-swpb-file-scanner.php:231
+msgid "Could not write the temporary file list. Check that the backup folder is writable."
+msgstr ""
+
+#: includes/engine/class-swpb-gzip-writer.php:49
+msgid "Could not write the database backup file. Check that the backup folder is writable."
+msgstr ""
+
+#. translators: 1: storage name, 2: error message
+#: includes/engine/class-swpb-retention.php:67
+#, php-format
+msgid "Could not delete an old backup from %1$s: %2$s"
+msgstr ""
+
+#: includes/engine/class-swpb-runner.php:71
+msgid "A backup is already running. Wait for it to finish or cancel it first."
+msgstr ""
+
+#: includes/engine/class-swpb-runner.php:93
+msgid "Starting…"
+msgstr ""
+
+#. translators: %s: backup step name
+#: includes/engine/class-swpb-runner.php:203
+#, php-format
+msgid "The server repeatedly stopped the backup during the \"%s\" step. Try lowering \"Time per step\" under Settings → Advanced, or exclude very large files."
+msgstr ""
+
+#: includes/engine/class-swpb-runner.php:210
+msgid "The backup took longer than 12 hours and was stopped."
+msgstr ""
+
+#: includes/engine/class-swpb-runner.php:386
+msgid "The PHP \"zlib\" extension is required to create backups. Ask your host to enable it."
+msgstr ""
+
+#: includes/engine/class-swpb-runner.php:414
+msgid "Preparing…"
+msgstr ""
+
+#. translators: 1: current table number, 2: total tables
+#: includes/engine/class-swpb-runner.php:427
+#, php-format
+msgid "Backing up database (table %1$d of %2$d)…"
+msgstr ""
+
+#. translators: %s: number of files found so far
+#: includes/engine/class-swpb-runner.php:447
+#, php-format
+msgid "Finding files (%s found)…"
+msgstr ""
+
+#. translators: %d: number of files
+#: includes/engine/class-swpb-runner.php:459
+#, php-format
+msgid "%d unreadable or excluded-by-size files were skipped (see the log)."
+msgstr ""
+
+#. translators: 1: needed size, 2: free size
+#: includes/engine/class-swpb-runner.php:466
+#, php-format
+msgid "Not enough free disk space on the server. The backup needs about %1$s but only %2$s is free. Delete old backups, exclude large folders, or choose \"Database only\"."
+msgstr ""
+
+#: includes/engine/class-swpb-runner.php:472
+msgid "Free disk space is low; the backup may fail if files do not compress well."
+msgstr ""
+
+#: includes/engine/class-swpb-runner.php:493
+msgid "The temporary file list is missing. Please start the backup again."
+msgstr ""
+
+#. translators: 1: files done, 2: total files
+#: includes/engine/class-swpb-runner.php:564
+#, php-format
+msgid "Compressing files (%1$s of %2$s)…"
+msgstr ""
+
+#: includes/engine/class-swpb-runner.php:594
+msgid "Could not move the finished backup into the backup folder."
+msgstr ""
+
+#: includes/engine/class-swpb-runner.php:634
+msgid "Backup created."
+msgstr ""
+
+#: includes/engine/class-swpb-runner.php:663
+msgid "Storage destination or backup file no longer exists."
+msgstr ""
+
+#. translators: 1: file name, 2: storage name
+#: includes/engine/class-swpb-runner.php:669
+#, php-format
+msgid "Uploading %1$s to %2$s…"
+msgstr ""
+
+#. translators: 1: file name, 2: storage name, 3: error
+#: includes/engine/class-swpb-runner.php:697
+#, php-format
+msgid "Could not upload %1$s to %2$s: %3$s"
+msgstr ""
+
+#: includes/engine/class-swpb-runner.php:726
+msgid "Removing old backups…"
+msgstr ""
+
+#: includes/engine/class-swpb-runner.php:742
+msgid "Backup finished with warnings."
+msgstr ""
+
+#: includes/engine/class-swpb-runner.php:756
+msgid "Backup failed."
+msgstr ""
+
+#: includes/engine/class-swpb-scheduler.php:100
+msgid "Automatic backups are off."
+msgstr ""
+
+#. translators: 1: date and time, 2: relative time like "5 hours"
+#: includes/engine/class-swpb-scheduler.php:104
+#, php-format
+msgid "Next automatic backup: %1$s (in %2$s)"
+msgstr ""
+
+#: includes/engine/class-swpb-zip-writer.php:53
+msgid "Could not write the files archive. Check that the backup folder is writable and has free space."
+msgstr ""
+
+#: includes/storage/class-swpb-destinations.php:71
+#: includes/storage/class-swpb-destinations.php:171
+msgid "Unknown storage type."
+msgstr ""
+
+#: includes/storage/class-swpb-destinations.php:100
+msgid "This server cannot encrypt passwords (sodium/OpenSSL missing), so they cannot be stored safely."
+msgstr ""
+
+#: includes/storage/class-swpb-storage-dropbox.php:30
+msgid "App key"
+msgstr ""
+
+#: includes/storage/class-swpb-storage-dropbox.php:33
+msgid "From the Settings tab of your app in the Dropbox App Console. The App secret is not needed."
+msgstr ""
+
+#: includes/storage/class-swpb-storage-dropbox.php:36
+msgid "Folder inside the app folder"
+msgstr ""
+
+#: includes/storage/class-swpb-storage-dropbox.php:39
+msgid "Backups are stored in Dropbox/Apps/<App folder name>/<this folder>. {site} is replaced with this site's address, so several sites can share one app."
+msgstr ""
+
+#: includes/storage/class-swpb-storage-dropbox.php:47
+msgid "1. Create the app"
+msgstr ""
+
+#: includes/storage/class-swpb-storage-dropbox.php:48
+msgid "Go to dropbox.com/developers/apps and click \"Create app\"."
+msgstr ""
+
+#: includes/storage/class-swpb-storage-dropbox.php:49
+msgid "\"Choose an API\": select \"Scoped access\"."
+msgstr ""
+
+#: includes/storage/class-swpb-storage-dropbox.php:50
+msgid "\"Choose the type of access you need\": select \"App folder\". seljeBackup can then only reach its own folder, never the rest of your Dropbox."
+msgstr ""
+
+#: includes/storage/class-swpb-storage-dropbox.php:51
+msgid "\"Name your app\": any name that is unique on Dropbox, for example \"seljeBackup-yourname\". Click \"Create app\". Already have an app from another site? Skip this part and reuse it."
+msgstr ""
+
+#: includes/storage/class-swpb-storage-dropbox.php:53
+msgid "2. Settings tab (top to bottom)"
+msgstr ""
+
+#: includes/storage/class-swpb-storage-dropbox.php:54
+msgid "Status: leave it at \"Development\". Only you connect to the app, so you never need \"Apply for production\"."
+msgstr ""
+
+#: includes/storage/class-swpb-storage-dropbox.php:55
+msgid "Development users: leave it at \"Only you\"."
+msgstr ""
+
+#: includes/storage/class-swpb-storage-dropbox.php:56
+msgid "Permission type: must say \"Scoped App (App Folder)\". If it says \"Full Dropbox\", create a new app and choose \"App folder\"."
+msgstr ""
+
+#: includes/storage/class-swpb-storage-dropbox.php:57
+msgid "App folder name: the folder your backups go into, under Dropbox → Apps. Change it if you like."
+msgstr ""
+
+#: includes/storage/class-swpb-storage-dropbox.php:58
+msgid "App key: copy it into the \"App key\" field in this form. The App secret is not used by seljeBackup; keep it private."
+msgstr ""
+
+#: includes/storage/class-swpb-storage-dropbox.php:59
+msgid "OAuth 2 → Redirect URIs: paste exactly {redirect} and click \"Add\". Backing up several sites? Add the redirect URI of every site here and use the same App key on all of them."
+msgstr ""
+
+#: includes/storage/class-swpb-storage-dropbox.php:60
+msgid "Allow public clients (Implicit Grant & PKCE): must be \"Allow\" (the default). seljeBackup connects without the App secret, which only works when this is allowed."
+msgstr ""
+
+#: includes/storage/class-swpb-storage-dropbox.php:61
+msgid "Generated access token, Chooser / Saver / Embedder domains and Webhooks: leave them empty. They are not needed."
+msgstr ""
+
+#: includes/storage/class-swpb-storage-dropbox.php:63
+msgid "3. Permissions tab"
+msgstr ""
+
+#: includes/storage/class-swpb-storage-dropbox.php:64
+msgid "Tick only files.content.write. Leave everything else as it is (account_info.read is already ticked; if Dropbox ticks related permissions automatically, that is fine)."
+msgstr ""
+
+#: includes/storage/class-swpb-storage-dropbox.php:65
+msgid "Click \"Submit\" at the bottom of the page. Permissions changed after connecting only take effect after you click \"Reconnect\" in seljeBackup."
+msgstr ""
+
+#: includes/storage/class-swpb-storage-dropbox.php:66
+msgid "The Branding and Analytics tabs are optional and not needed."
+msgstr ""
+
+#: includes/storage/class-swpb-storage-dropbox.php:68
+msgid "4. In this form"
+msgstr ""
+
+#: includes/storage/class-swpb-storage-dropbox.php:69
+msgid "Paste the App key, click \"Save\", then \"Connect\" and approve access in Dropbox. Finish with \"Test connection\"."
+msgstr ""
+
+#: includes/storage/class-swpb-storage-dropbox.php:83
+msgid "Dropbox only accepts redirect URIs that start with https:// (except localhost), and this site uses http://. Enable HTTPS for the site first (on a Local test site: SSL → Trust, then change both addresses under Settings → General to https://) and reload this page."
+msgstr ""
+
+#: includes/storage/class-swpb-storage-dropbox.php:123
+msgid "Dropbox (step 1 of 3: reading your account)"
+msgstr ""
+
+#: includes/storage/class-swpb-storage-dropbox.php:137
+msgid "Dropbox (step 2 of 3: uploading a test file)"
+msgstr ""
+
+#: includes/storage/class-swpb-storage-dropbox.php:142
+msgid "Step 3 of 3 (deleting the test file) failed:"
+msgstr ""
+
+#. translators: 1: account name, 2: folder
+#: includes/storage/class-swpb-storage-dropbox.php:147
+#, php-format
+msgid "Connected as %1$s. Backups go to Apps/<app name>%2$s."
+msgstr ""
+
+#: includes/storage/class-swpb-storage-dropbox.php:232
+msgid "Dropbox upload session expired; the upload will restart."
+msgstr ""
+
+#: includes/storage/class-swpb-storage-ftp.php:22
+msgid "FTP / FTPS"
+msgstr ""
+
+#: includes/storage/class-swpb-storage-ftp.php:32
+msgid "The PHP FTP extension is not installed on this server."
+msgstr ""
+
+#: includes/storage/class-swpb-storage-ftp.php:39
+msgid "Host"
+msgstr ""
+
+#: includes/storage/class-swpb-storage-ftp.php:45
+msgid "Port"
+msgstr ""
+
+#: includes/storage/class-swpb-storage-ftp.php:50
+msgid "Username"
+msgstr ""
+
+#: includes/storage/class-swpb-storage-ftp.php:55
+msgid "Password"
+msgstr ""
+
+#: includes/storage/class-swpb-storage-ftp.php:58
+msgid "Stored encrypted."
+msgstr ""
+
+#: includes/storage/class-swpb-storage-ftp.php:61
+msgid "Remote folder"
+msgstr ""
+
+#: includes/storage/class-swpb-storage-ftp.php:64
+msgid "Relative to the FTP user's home folder. Created automatically."
+msgstr ""
+
+#: includes/storage/class-swpb-storage-ftp.php:67
+msgid "Use FTPS (explicit TLS)"
+msgstr ""
+
+#: includes/storage/class-swpb-storage-ftp.php:70
+msgid "Encrypts the password and data in transit. Turn off only if your server does not support it."
+msgstr ""
+
+#: includes/storage/class-swpb-storage-ftp.php:73
+msgid "Passive mode"
+msgstr ""
+
+#: includes/storage/class-swpb-storage-ftp.php:76
+msgid "Recommended; works through most firewalls."
+msgstr ""
+
+#: includes/storage/class-swpb-storage-ftp.php:84
+msgid "Create an FTP account on the receiving server or NAS, ideally limited to one folder."
+msgstr ""
+
+#: includes/storage/class-swpb-storage-ftp.php:85
+msgid "Enter host, username and password, save and click \"Test connection\"."
+msgstr ""
+
+#: includes/storage/class-swpb-storage-ftp.php:86
+msgid "Plain FTP sends your password unencrypted — prefer FTPS, or use S3-compatible storage instead."
+msgstr ""
+
+#: includes/storage/class-swpb-storage-ftp.php:100
+msgid "Connected, but could not write to the remote folder. Check the folder permissions."
+msgstr ""
+
+#. translators: %s: remote folder
+#: includes/storage/class-swpb-storage-ftp.php:109
+#, php-format
+msgid "Connected. Backups go to \"%s\"."
+msgstr ""
+
+#: includes/storage/class-swpb-storage-ftp.php:145
+#: includes/storage/class-swpb-storage-ftp.php:179
+msgid "FTP upload failed. Check free space and permissions on the FTP server."
+msgstr ""
+
+#: includes/storage/class-swpb-storage-ftp.php:153
+msgid "The uploaded file size does not match; the FTP upload will restart."
+msgstr ""
+
+#: includes/storage/class-swpb-storage-ftp.php:195
+msgid "FTPS is not available in this PHP installation. Turn off FTPS or use another storage type."
+msgstr ""
+
+#. translators: %s: host name
+#: includes/storage/class-swpb-storage-ftp.php:203
+#, php-format
+msgid "Could not connect to the FTP server %s."
+msgstr ""
+
+#: includes/storage/class-swpb-storage-ftp.php:207
+msgid "FTP login failed. Check the username and password."
+msgstr ""
+
+#: includes/storage/class-swpb-storage-gdrive.php:32
+msgid "Client ID"
+msgstr ""
+
+#: includes/storage/class-swpb-storage-gdrive.php:35
+msgid "From Google Cloud Console → APIs & Services → Credentials → OAuth 2.0 Client IDs."
+msgstr ""
+
+#: includes/storage/class-swpb-storage-gdrive.php:38
+msgid "Client secret"
+msgstr ""
+
+#: includes/storage/class-swpb-storage-gdrive.php:41
+msgid "Shown next to the Client ID. Stored encrypted."
+msgstr ""
+
+#: includes/storage/class-swpb-storage-gdrive.php:44
+msgid "Folder name in Google Drive"
+msgstr ""
+
+#: includes/storage/class-swpb-storage-gdrive.php:47
+msgid "Created automatically in the root of your Drive. {site} is replaced with this site's address."
+msgstr ""
+
+#: includes/storage/class-swpb-storage-gdrive.php:55
+msgid "Go to console.cloud.google.com and create a project (or pick an existing one)."
+msgstr ""
+
+#: includes/storage/class-swpb-storage-gdrive.php:56
+msgid "APIs & Services → Library: search for \"Google Drive API\" and click Enable."
+msgstr ""
+
+#: includes/storage/class-swpb-storage-gdrive.php:57
+msgid "APIs & Services → OAuth consent screen (Google Auth Platform): choose \"External\", fill in an app name and your email. Under Data access / Scopes add \".../auth/drive.file\"."
+msgstr ""
+
+#: includes/storage/class-swpb-storage-gdrive.php:58
+msgid "IMPORTANT: under Audience, click \"Publish app\" (status \"In production\"). Apps left in \"Testing\" lose access after 7 days, which would stop your scheduled backups. drive.file is a non-sensitive scope, so no Google review is needed."
+msgstr ""
+
+#: includes/storage/class-swpb-storage-gdrive.php:59
+msgid "APIs & Services → Credentials → Create credentials → OAuth client ID → type \"Web application\"."
+msgstr ""
+
+#: includes/storage/class-swpb-storage-gdrive.php:60
+msgid "Under \"Authorized redirect URIs\" add exactly: {redirect}"
+msgstr ""
+
+#: includes/storage/class-swpb-storage-gdrive.php:61
+msgid "Copy the Client ID and Client secret into this form, save, then click \"Connect\"."
+msgstr ""
+
+#: includes/storage/class-swpb-storage-gdrive.php:62
+msgid "Backing up more sites? Reuse the same Google project and OAuth client: add the redirect URI of every site under Authorized redirect URIs and use the same Client ID and secret everywhere."
+msgstr ""
+
+#. translators: %s: free space
+#: includes/storage/class-swpb-storage-gdrive.php:113
+#: includes/storage/class-swpb-storage-onedrive.php:124
+#, php-format
+msgid "(%s free)"
+msgstr ""
+
+#. translators: 1: Google account email, 2: folder name
+#: includes/storage/class-swpb-storage-gdrive.php:119
+#, php-format
+msgid "Connected as %1$s. Backups go to the folder \"%2$s\"."
+msgstr ""
+
+#: includes/storage/class-swpb-storage-gdrive.php:183
+msgid "Google Drive upload session expired; the upload will restart."
+msgstr ""
+
+#: includes/storage/class-swpb-storage-oauth.php:105
+msgid "The provider did not return a long-lived (refresh) token, so automatic backups would stop working after an hour. Remove the app's access in your account settings and connect again."
+msgstr ""
+
+#. translators: %s: storage name
+#: includes/storage/class-swpb-storage-oauth.php:125
+#, php-format
+msgid "%s is not connected. Open the Storage tab and click \"Connect\"."
+msgstr ""
+
+#. translators: %s: storage name
+#: includes/storage/class-swpb-storage-oauth.php:165
+#, php-format
+msgid "Access to %s has expired or was revoked (for Google: apps left in \"Testing\" expire after 7 days). Open the Storage tab and click \"Connect\" again."
+msgstr ""
+
+#. translators: 1: storage name, 2: error from the provider
+#: includes/storage/class-swpb-storage-oauth.php:172
+#, php-format
+msgid "%1$s did not accept the app credentials (%2$s). Check the Client ID / App key and secret, and that the redirect URI is registered exactly as shown in the setup guide."
+msgstr ""
+
+#: includes/storage/class-swpb-storage-onedrive.php:28
+msgid "Application (client) ID"
+msgstr ""
+
+#: includes/storage/class-swpb-storage-onedrive.php:31
+msgid "From the Overview page of your app registration in the Microsoft Entra admin center / Azure portal."
+msgstr ""
+
+#: includes/storage/class-swpb-storage-onedrive.php:34
+msgid "Client secret (value)"
+msgstr ""
+
+#: includes/storage/class-swpb-storage-onedrive.php:37
+msgid "Certificates & secrets → New client secret → copy the \"Value\" (not the Secret ID). Stored encrypted. Note its expiry date: you must create a new secret and reconnect before it expires."
+msgstr ""
+
+#: includes/storage/class-swpb-storage-onedrive.php:40
+msgid "Account type"
+msgstr ""
+
+#: includes/storage/class-swpb-storage-onedrive.php:44
+msgid "Personal and work/school accounts (common)"
+msgstr ""
+
+#: includes/storage/class-swpb-storage-onedrive.php:45
+msgid "Personal Microsoft accounts only (consumers)"
+msgstr ""
+
+#: includes/storage/class-swpb-storage-onedrive.php:46
+msgid "Work/school accounts only (organizations)"
+msgstr ""
+
+#: includes/storage/class-swpb-storage-onedrive.php:48
+msgid "Must match \"Supported account types\" in your app registration."
+msgstr ""
+
+#: includes/storage/class-swpb-storage-onedrive.php:51
+msgid "Folder path in OneDrive"
+msgstr ""
+
+#: includes/storage/class-swpb-storage-onedrive.php:54
+msgid "Created automatically. {site} is replaced with this site's address."
+msgstr ""
+
+#: includes/storage/class-swpb-storage-onedrive.php:62
+msgid "Sign in to entra.microsoft.com (or portal.azure.com) with any Microsoft account → App registrations → New registration."
+msgstr ""
+
+#: includes/storage/class-swpb-storage-onedrive.php:63
+msgid "Name: anything, e.g. \"My site backups\". Supported account types: \"Accounts in any organizational directory and personal Microsoft accounts\" (or personal only)."
+msgstr ""
+
+#: includes/storage/class-swpb-storage-onedrive.php:64
+msgid "Redirect URI: platform \"Web\", value exactly: {redirect}"
+msgstr ""
+
+#: includes/storage/class-swpb-storage-onedrive.php:65
+msgid "After creating: API permissions → Add a permission → Microsoft Graph → Delegated → add \"Files.ReadWrite\" and \"offline_access\"."
+msgstr ""
+
+#: includes/storage/class-swpb-storage-onedrive.php:66
+msgid "Certificates & secrets → New client secret (choose the longest expiry) → copy the Value."
+msgstr ""
+
+#: includes/storage/class-swpb-storage-onedrive.php:67
+msgid "Copy the Application (client) ID from Overview and the secret Value into this form, save, then click \"Connect\"."
+msgstr ""
+
+#: includes/storage/class-swpb-storage-onedrive.php:68
+msgid "Backing up more sites? Reuse the same app registration: add the redirect URI of every site under Authentication and use the same ID and secret everywhere."
+msgstr ""
+
+#. translators: 1: account name, 2: folder path
+#: includes/storage/class-swpb-storage-onedrive.php:129
+#, php-format
+msgid "Connected to the OneDrive of %1$s. Backups go to \"%2$s\"."
+msgstr ""
+
+#: includes/storage/class-swpb-storage-onedrive.php:185
+msgid "OneDrive upload session expired; the upload will restart."
+msgstr ""
+
+#. translators: %d: HTTP status code
+#: includes/storage/class-swpb-storage-onedrive.php:228
+#, php-format
+msgid "OneDrive: could not check the backup folder (HTTP %d)."
+msgstr ""
+
+#: includes/storage/class-swpb-storage-s3.php:20
+msgid "S3 Compatible"
+msgstr ""
+
+#: includes/storage/class-swpb-storage-s3.php:27
+msgid "Endpoint"
+msgstr ""
+
+#: includes/storage/class-swpb-storage-s3.php:30
+msgid "Leave empty for Amazon S3. Examples: s3.eu-central-003.backblazeb2.com (Backblaze B2), s3.eu-central-1.wasabisys.com (Wasabi), <account-id>.r2.cloudflarestorage.com (Cloudflare R2), fra1.digitaloceanspaces.com (DigitalOcean)."
+msgstr ""
+
+#: includes/storage/class-swpb-storage-s3.php:33
+msgid "Region"
+msgstr ""
+
+#: includes/storage/class-swpb-storage-s3.php:37
+msgid "For example eu-north-1 (AWS Stockholm), eu-central-003 (B2), auto (Cloudflare R2)."
+msgstr ""
+
+#: includes/storage/class-swpb-storage-s3.php:40
+msgid "Bucket"
+msgstr ""
+
+#: includes/storage/class-swpb-storage-s3.php:43
+msgid "The bucket must already exist. Keep it private."
+msgstr ""
+
+#: includes/storage/class-swpb-storage-s3.php:46
+msgid "Access key ID"
+msgstr ""
+
+#: includes/storage/class-swpb-storage-s3.php:49
+msgid "Called \"keyID\" in Backblaze B2."
+msgstr ""
+
+#: includes/storage/class-swpb-storage-s3.php:52
+msgid "Secret access key"
+msgstr ""
+
+#: includes/storage/class-swpb-storage-s3.php:55
+msgid "Called \"applicationKey\" in Backblaze B2. Stored encrypted."
+msgstr ""
+
+#: includes/storage/class-swpb-storage-s3.php:58
+msgid "Folder (key prefix)"
+msgstr ""
+
+#: includes/storage/class-swpb-storage-s3.php:61
+msgid "{site} is replaced with this site's address."
+msgstr ""
+
+#: includes/storage/class-swpb-storage-s3.php:64
+msgid "Use path-style URLs"
+msgstr ""
+
+#: includes/storage/class-swpb-storage-s3.php:67
+msgid "Needed for MinIO and some self-hosted servers. Leave off for AWS, B2, Wasabi and R2."
+msgstr ""
+
+#: includes/storage/class-swpb-storage-s3.php:75
+msgid "Create a private bucket in your provider's console (Amazon S3, Backblaze B2, Wasabi, Cloudflare R2, …)."
+msgstr ""
+
+#: includes/storage/class-swpb-storage-s3.php:76
+msgid "Create an access key limited to that bucket with read, write, list and delete permissions (AWS: an IAM user with a policy for s3:PutObject, s3:GetObject, s3:DeleteObject, s3:ListBucket on the bucket)."
+msgstr ""
+
+#: includes/storage/class-swpb-storage-s3.php:77
+msgid "Enter the endpoint (empty for AWS), region, bucket and keys here, save and click \"Test connection\"."
+msgstr ""
+
+#: includes/storage/class-swpb-storage-s3.php:78
+msgid "Tip: Backblaze B2 and Wasabi are inexpensive options for backups. Add a lifecycle rule that aborts incomplete multipart uploads after a few days."
+msgstr ""
+
+#. translators: 1: bucket, 2: folder
+#: includes/storage/class-swpb-storage-s3.php:96
+#, php-format
+msgid "Connected. Backups go to bucket \"%1$s\", folder \"%2$s\"."
+msgstr ""
+
+#. translators: %s: error message
+#: includes/storage/class-swpb-storage.php:135
+#, php-format
+msgid "Network error: %s"
+msgstr ""
+
+#. translators: 1: service name, 2: permission name
+#: includes/storage/class-swpb-storage.php:167
+#, php-format
+msgid "%1$s: the app is missing the permission \"%2$s\". Tick it on the Permissions tab of your app, click Submit, then click \"Reconnect\" here."
+msgstr ""
+
+#: includes/storage/class-swpb-storage.php:196
+msgid "The connection has expired or was revoked — click \"Connect\" again."
+msgstr ""
+
+#: includes/storage/class-swpb-storage.php:198
+msgid "Access denied — check the permissions of the app/keys."
+msgstr ""
+
+#: includes/storage/class-swpb-storage.php:200
+msgid "The storage may be full."
+msgstr ""
+
+#. translators: 1: service name, 2: HTTP status, 3: error detail
+#: includes/storage/class-swpb-storage.php:204
+#, php-format
+msgid "%1$s returned HTTP %2$d: %3$s"
+msgstr ""
+
+#: includes/storage/class-swpb-storage.php:211
+msgid "Could not read the backup file for upload."
+msgstr ""
+
+#: templates/admin-page.php:21
+#: templates/admin-page.php:73
+msgid "Documentation"
+msgstr ""
+
+#: templates/admin-page.php:22
+#: templates/tab-storage.php:228
+msgid "Close"
+msgstr ""
+
+#: templates/admin-page.php:35
+msgid "Simple backups of your database and files — on this server or in your cloud storage."
+msgstr ""
+
+#: templates/admin-page.php:41
+msgid "Support development by making a donation."
+msgstr ""
+
+#: templates/admin-page.php:42
+msgid "Donate"
+msgstr ""
+
+#: templates/admin-page.php:48
+msgid "seljeBackup sections"
+msgstr ""
+
+#: templates/admin-page.php:70
+msgid "-FROM THE DEVELOPER-"
+msgstr ""
+
+#: templates/admin-page.php:72
+msgid "Developer webpage"
+msgstr ""
+
+#: templates/admin-page.php:76
+msgid "Other plugins"
+msgstr ""
+
+#: templates/admin-page.php:78
+msgid "seljeDrive Document Library for Google Drive"
+msgstr ""
+
+#: templates/admin-page.php:79
+msgid "seljeVisitorsFlags"
+msgstr ""
+
+#: templates/admin-page.php:82
+msgid "Other software"
+msgstr ""
+
+#: templates/admin-page.php:84
+msgid "Leagues 4 Friends - Run any league or tournament with your friends or foes"
+msgstr ""
+
+#: templates/admin-page.php:85
+msgid "sTimeFlow - timeline builder"
+msgstr ""
+
+#: templates/admin-page.php:86
+msgid "skrivline - your notetaking app"
+msgstr ""
+
+#: templates/admin-page.php:89
+msgid "Contact"
+msgstr ""
+
+#: templates/admin-page.php:91
+msgid "Discord"
+msgstr ""
+
+#: templates/admin-page.php:92
+msgid "seljeSoft"
+msgstr ""
+
+#: templates/admin-page.php:95
+msgid "Visit our vacation homes"
+msgstr ""
+
+#: templates/admin-page.php:97
+msgid "Sansel Rental - your vacation homes in Norway and Spain"
+msgstr ""
+
+#: templates/tab-backups.php:16
+msgid "Create your first backup"
+msgstr ""
+
+#: templates/tab-backups.php:22
+msgid "Date"
+msgstr ""
+
+#: templates/tab-backups.php:23
+msgid "Type"
+msgstr ""
+
+#: templates/tab-backups.php:24
+msgid "Size"
+msgstr ""
+
+#: templates/tab-backups.php:25
+#: templates/tab-dashboard.php:130
+msgid "Stored in"
+msgstr ""
+
+#: templates/tab-backups.php:26
+#: templates/tab-storage.php:30
+msgid "Actions"
+msgstr ""
+
+#: templates/tab-backups.php:38
+msgid "manual"
+msgstr ""
+
+#: templates/tab-backups.php:39
+msgid "scheduled"
+msgstr ""
+
+#: templates/tab-backups.php:40
+msgid "remote"
+msgstr ""
+
+#: templates/tab-backups.php:50
+msgid "This server"
+msgstr ""
+
+#: templates/tab-backups.php:61
+msgid "warnings"
+msgstr ""
+
+#: templates/tab-backups.php:70
+#: templates/tab-settings.php:73
+msgid "Files"
+msgstr ""
+
+#: templates/tab-backups.php:76
+msgid "Log"
+msgstr ""
+
+#: templates/tab-backups.php:81
+msgid "Delete this backup?"
+msgstr ""
+
+#: templates/tab-backups.php:85
+msgid "Delete"
+msgstr ""
+
+#: templates/tab-backups.php:87
+msgid "also from cloud"
+msgstr ""
+
+#. translators: %s: folder path
+#: templates/tab-backups.php:101
+#, php-format
+msgid "Backups on this server are stored in %s (protected from web access)."
+msgstr ""
+
+#: templates/tab-backups.php:110
+msgid "How do I restore or rebuild my site from a backup?"
+msgstr ""
+
+#: templates/tab-backups.php:112
+msgid "Every backup is two ordinary files, so no plugin is needed to restore it: …_database.sql.gz (all posts, pages, settings, users, orders) and …_files.zip (wp-content with themes, plugins and uploads, plus wp-config.php without its security keys, and .htaccess)."
+msgstr ""
+
+#: templates/tab-backups.php:114
+msgid "What you need"
+msgstr ""
+
+#: templates/tab-backups.php:116
+msgid "Both backup files: download them here, or from your cloud storage (for example Dropbox → Apps → <App folder name> → <site>)."
+msgstr ""
+
+#: templates/tab-backups.php:117
+msgid "Access to your hosting: a file manager or FTP/SFTP, and phpMyAdmin (or your host's database tool)."
+msgstr ""
+
+#: templates/tab-backups.php:118
+msgid "For a full rebuild: WordPress itself from wordpress.org. The WordPress core folders (wp-admin and wp-includes) are not in the backup by default because they are the same for every site and can always be downloaded again."
+msgstr ""
+
+#: templates/tab-backups.php:121
+msgid "A. Quick restore — WordPress still runs on the same site"
+msgstr ""
+
+#: templates/tab-backups.php:123
+msgid "Make a new backup first, so you can go back if needed."
+msgstr ""
+
+#: templates/tab-backups.php:124
+msgid "Database: open phpMyAdmin, select the site's database, choose Import, pick the …_database.sql.gz file (no need to unzip it) and click Import/Go. The WordPress tables are replaced with the ones from the backup."
+msgstr ""
+
+#: templates/tab-backups.php:125
+msgid "Files (only if files are broken or missing): unzip …_files.zip on your computer and upload the wp-content folder to the WordPress folder on the server, replacing the existing files."
+msgstr ""
+
+#: templates/tab-backups.php:126
+msgid "Log in again (users and passwords are as they were in the backup), go to Settings → Permalinks and click Save, then clear any cache plugin."
+msgstr ""
+
+#: templates/tab-backups.php:129
+msgid "B. Full rebuild — empty hosting account, new server or new address"
+msgstr ""
+
+#: templates/tab-backups.php:131
+msgid "Unzip …_files.zip on your computer and open seljebackup-manifest.json. Note the WordPress version, the table prefix and the old site address."
+msgstr ""
+
+#: templates/tab-backups.php:132
+msgid "Download WordPress from wordpress.org (preferably the same version as in the manifest: wordpress.org/download/releases). Upload the contents of its \"wordpress\" folder to your web folder (often public_html). Do not run the WordPress installer."
+msgstr ""
+
+#: templates/tab-backups.php:133
+msgid "Upload from the unzipped backup: the wp-content folder (replace the one that came with WordPress), and wp-config.php and .htaccess into the same folder as wp-admin."
+msgstr ""
+
+#: templates/tab-backups.php:134
+msgid "Create an empty database and a database user in your hosting control panel. If the database name, user, password or server differ from the old site, change DB_NAME, DB_USER, DB_PASSWORD and DB_HOST in wp-config.php. Do not change $table_prefix. Backups never contain the real security keys: replace the eight lines that say \"put your unique phrase here\" with new ones from api.wordpress.org/secret-key/1.1/salt (if you skip this, WordPress creates keys by itself)."
+msgstr ""
+
+#: templates/tab-backups.php:135
+msgid "Import …_database.sql.gz into the new database with phpMyAdmin (Import). If the file is larger than phpMyAdmin allows, use your host's import tool, or SSH:"
+msgstr ""
+
+#: templates/tab-backups.php:138
+msgid "Moving to a new address? Replace the old address with the new one using WP-CLI or a search-and-replace plugin (for example Better Search Replace). Never use find/replace in the .sql file itself: WordPress stores some settings in a format that breaks when text lengths change."
+msgstr ""
+
+#: templates/tab-backups.php:141
+msgid "Log in at /wp-admin with a user from the backup (everyone has to log in again because the security keys are new), go to Settings → Permalinks and click Save, clear caches, and check a few pages and images."
+msgstr ""
+
+#: templates/tab-backups.php:142
+msgid "In seljeBackup → Storage, connect each storage again (or enter its password again): saved connections are protected with the old security keys and cannot be read on the rebuilt site."
+msgstr ""
+
+#: templates/tab-backups.php:144
+msgid "If \"Files\" was set to \"The entire WordPress folder\" in Settings, WordPress itself is already in the zip: skip step 2 and upload everything from the zip."
+msgstr ""
+
+#: templates/tab-backups.php:146
+msgid "If something goes wrong"
+msgstr ""
+
+#: templates/tab-backups.php:148
+msgid "\"Error establishing a database connection\": the database details in wp-config.php do not match the new database (step B4)."
+msgstr ""
+
+#: templates/tab-backups.php:149
+msgid "Only the front page works, other pages show \"Not found\": go to Settings → Permalinks and click Save, or upload .htaccess again."
+msgstr ""
+
+#: templates/tab-backups.php:150
+msgid "Images are missing: the wp-content/uploads folder was not uploaded completely."
+msgstr ""
+
+#: templates/tab-backups.php:151
+msgid "The site redirects to the old address: the search-and-replace in step B6 was not done (or not for all tables)."
+msgstr ""
+
+#: templates/tab-backups.php:152
+msgid "The import stops or times out: use the host's import tool or the SSH command in step B5."
+msgstr ""
+
+#: templates/tab-dashboard.php:18
+msgid "Welcome! Set up backups in three quick choices"
+msgstr ""
+
+#: templates/tab-dashboard.php:24
+msgid "What should be backed up?"
+msgstr ""
+
+#: templates/tab-dashboard.php:25
+msgid "Everything: database + files (recommended)"
+msgstr ""
+
+#: templates/tab-dashboard.php:26
+msgid "Database only (posts, pages, settings, users — small and fast)"
+msgstr ""
+
+#: templates/tab-dashboard.php:30
+msgid "How often?"
+msgstr ""
+
+#: templates/tab-dashboard.php:31
+msgid "Every day (recommended)"
+msgstr ""
+
+#: templates/tab-dashboard.php:32
+#: templates/tab-settings.php:25
+msgid "Every week"
+msgstr ""
+
+#: templates/tab-dashboard.php:33
+msgid "Only when I click \"Back up now\""
+msgstr ""
+
+#: templates/tab-dashboard.php:37
+msgid "Where should backups be kept?"
+msgstr ""
+
+#: templates/tab-dashboard.php:38
+msgid "On this server only (you can add cloud storage later)"
+msgstr ""
+
+#: templates/tab-dashboard.php:44
+msgid "A copy outside this server protects you if the server is hacked or the host fails."
+msgstr ""
+
+#: templates/tab-dashboard.php:47
+msgid "Save and continue"
+msgstr ""
+
+#: templates/tab-dashboard.php:57
+msgid "Back up now"
+msgstr ""
+
+#: templates/tab-dashboard.php:60
+msgid "Backup type"
+msgstr ""
+
+#: templates/tab-dashboard.php:67
+msgid "Creates two files: one for the database (.sql.gz) and one for your files (.zip)."
+msgstr ""
+
+#: templates/tab-dashboard.php:77
+msgid "Cancel backup"
+msgstr ""
+
+#: templates/tab-dashboard.php:85
+#: templates/tab-storage.php:28
+msgid "Status"
+msgstr ""
+
+#: templates/tab-dashboard.php:89
+msgid "Last backup"
+msgstr ""
+
+#. translators: 1: date, 2: relative time, 3: backup type, 4: size
+#: templates/tab-dashboard.php:96
+#, php-format
+msgid "%1$s (%2$s ago) — %3$s, %4$s"
+msgstr ""
+
+#: templates/tab-dashboard.php:104
+msgid "with warnings"
+msgstr ""
+
+#: templates/tab-dashboard.php:107
+msgid "No backups yet"
+msgstr ""
+
+#. translators: %s: error message
+#: templates/tab-dashboard.php:114
+#, php-format
+msgid "The most recent attempt failed: %s"
+msgstr ""
+
+#: templates/tab-dashboard.php:123
+msgid "Schedule"
+msgstr ""
+
+#: templates/tab-dashboard.php:126
+msgid "Change"
+msgstr ""
+
+#. translators: %d: number of backups kept
+#: templates/tab-dashboard.php:135
+#, php-format
+msgid "This server (keeps the last %d backup)"
+msgid_plural "This server (keeps the last %d backups)"
+msgstr[0] ""
+msgstr[1] ""
+
+#: templates/tab-dashboard.php:151
+msgid "ready"
+msgstr ""
+
+#: templates/tab-dashboard.php:153
+msgid "paused"
+msgstr ""
+
+#: templates/tab-dashboard.php:155
+msgid "not connected"
+msgstr ""
+
+#: templates/tab-dashboard.php:161
+msgid "Tip: add cloud storage so a copy survives if this server fails."
+msgstr ""
+
+#: templates/tab-dashboard.php:162
+#: templates/tab-storage.php:87
+msgid "Add storage"
+msgstr ""
+
+#: templates/tab-dashboard.php:173
+msgid "What takes up space?"
+msgstr ""
+
+#: templates/tab-dashboard.php:174
+msgid "Measures your site's folders, largest files and database tables, and shows what goes into your backups. Nothing is changed or deleted — you only choose what to skip."
+msgstr ""
+
+#: templates/tab-dashboard.php:176
+msgid "Analyze now"
+msgstr ""
+
+#: templates/tab-dashboard.php:185
+msgid "System check"
+msgstr ""
+
+#: templates/tab-dashboard.php:198
+msgid "Test background processing"
+msgstr ""
+
+#: templates/tab-remote.php:18
+msgid "Connect a dashboard"
+msgstr ""
+
+#: templates/tab-remote.php:19
+msgid "Let your own dashboard (or any tool) start backups and see their status. Create an API key and paste the connection string into your dashboard — that is all it needs."
+msgstr ""
+
+#: templates/tab-remote.php:22
+msgid "This site does not use HTTPS. The API key would be sent unencrypted — enable HTTPS before using remote access."
+msgstr ""
+
+#: templates/tab-remote.php:27
+msgid "Copy these now — the key is shown only once."
+msgstr ""
+
+#: templates/tab-remote.php:28
+msgid "Connection string (site address + key in one):"
+msgstr ""
+
+#: templates/tab-remote.php:33
+msgid "Or separately — API address:"
+msgstr ""
+
+#: templates/tab-remote.php:38
+msgid "API key:"
+msgstr ""
+
+#. translators: 1: key hint, 2: date, 3: last used
+#: templates/tab-remote.php:53
+#, php-format
+msgid "Active key %1$s, created %2$s. Last used: %3$s."
+msgstr ""
+
+#. translators: %s: time span, e.g. "5 minutes"
+#: templates/tab-remote.php:58
+#, php-format
+msgid "%s ago"
+msgstr ""
+
+#: templates/tab-remote.php:59
+msgid "never"
+msgstr ""
+
+#: templates/tab-remote.php:63
+msgid "Create a new key? The old key stops working immediately."
+msgstr ""
+
+#: templates/tab-remote.php:63
+msgid "Create new key"
+msgstr ""
+
+#: templates/tab-remote.php:64
+msgid "Revoke the API key? Connected dashboards lose access."
+msgstr ""
+
+#: templates/tab-remote.php:64
+msgid "Revoke key"
+msgstr ""
+
+#: templates/tab-remote.php:66
+msgid "Create API key"
+msgstr ""
+
+#: templates/tab-remote.php:71
+msgid "API reference for developers"
+msgstr ""
+
+#: templates/tab-remote.php:72
+msgid "Send the key in the header \"Authorization: Bearer <key>\" (or \"X-SWPB-Key: <key>\" if your host strips Authorization headers). A WordPress Application Password of an administrator also works."
+msgstr ""
+
+#: templates/tab-remote.php:75
+msgid "Health (ok / warning / error), last backup, running job, next scheduled run, storage status."
+msgstr ""
+
+#: templates/tab-remote.php:76
+msgid "Start a backup. Optional JSON body: {\"type\": \"full\" | \"database\" | \"files\"}. Returns 202, or 409 if one is already running."
+msgstr ""
+
+#: templates/tab-remote.php:77
+msgid "Progress of the current/last backup (poll every few seconds)."
+msgstr ""
+
+#: templates/tab-remote.php:78
+msgid "List of backups with sizes and where they are stored."
+msgstr ""
+
+#: templates/tab-remote.php:81
+msgid "Example:"
+msgstr ""
+
+#: templates/tab-remote.php:86
+msgid "The connection string is \"swpb1:\" followed by base64url-encoded JSON: {\"url\": \"<API address>\", \"key\": \"<API key>\", \"site\": \"<site name>\"}."
+msgstr ""
+
+#: templates/tab-remote.php:92
+msgid "Webhook (optional)"
+msgstr ""
+
+#: templates/tab-remote.php:93
+msgid "Your dashboard can be told when a backup finishes or fails, instead of asking repeatedly. We send a JSON POST signed with HMAC-SHA256 in the X-SWPB-Signature header."
+msgstr ""
+
+#: templates/tab-remote.php:98
+msgid "Save webhook"
+msgstr ""
+
+#: templates/tab-remote.php:101
+msgid "Signing secret:"
+msgstr ""
+
+#: templates/tab-remote.php:111
+msgid "Cron URL (makes schedules reliable)"
+msgstr ""
+
+#: templates/tab-remote.php:112
+msgid "WordPress only runs scheduled tasks when someone visits the site. On quiet sites, add this address to a free service such as cron-job.org (every 5–15 minutes), or to your host's cron jobs. It only starts due backups and continues running ones."
+msgstr ""
+
+#: templates/tab-remote.php:119
+msgid "Create a new cron URL"
+msgstr ""
+
+#: templates/tab-settings.php:18
+msgid "Automatic backups"
+msgstr ""
+
+#: templates/tab-settings.php:21
+msgid "How often"
+msgstr ""
+
+#: templates/tab-settings.php:24
+msgid "Every day"
+msgstr ""
+
+#: templates/tab-settings.php:26
+msgid "Every month"
+msgstr ""
+
+#: templates/tab-settings.php:27
+msgid "Off (manual only)"
+msgstr ""
+
+#: templates/tab-settings.php:30
+msgid "at"
+msgstr ""
+
+#. translators: %s: timezone name
+#: templates/tab-settings.php:36
+#, php-format
+msgid "Times use the site timezone (%s)."
+msgstr ""
+
+#: templates/tab-settings.php:42
+msgid "Day (weekly)"
+msgstr ""
+
+#: templates/tab-settings.php:52
+msgid "Day of month (monthly)"
+msgstr ""
+
+#: templates/tab-settings.php:56
+msgid "Automatic backups include"
+msgstr ""
+
+#: templates/tab-settings.php:70
+msgid "What to back up"
+msgstr ""
+
+#: templates/tab-settings.php:76
+msgid "wp-content + wp-config.php and .htaccess (recommended — themes, plugins, uploads)"
+msgstr ""
+
+#: templates/tab-settings.php:78
+msgid "The entire WordPress folder (also WordPress core files and anything else in the folder)"
+msgstr ""
+
+#: templates/tab-settings.php:79
+msgid "wp-config.php is always backed up without its security keys and salts (they are replaced with placeholders), so they never leave this server."
+msgstr ""
+
+#: templates/tab-settings.php:83
+msgid "Skip"
+msgstr ""
+
+#: templates/tab-settings.php:87
+msgid "Cache folders and other backup plugins' backups (recommended)"
+msgstr ""
+
+#: templates/tab-settings.php:90
+msgid "Developer folders (.git, node_modules)"
+msgstr ""
+
+#: templates/tab-settings.php:94
+msgid "Also skip"
+msgstr ""
+
+#: templates/tab-settings.php:97
+msgid "One path per line, relative to the WordPress folder. Wildcards (*) are allowed."
+msgstr ""
+
+#: templates/tab-settings.php:101
+msgid "Skip files larger than"
+msgstr ""
+
+#: templates/tab-settings.php:104
+msgid "0 = no limit."
+msgstr ""
+
+#. translators: %s: table prefix
+#: templates/tab-settings.php:115
+#, php-format
+msgid "Include tables that do not start with \"%s\" (other applications sharing this database)"
+msgstr ""
+
+#: templates/tab-settings.php:120
+msgid "Skip tables"
+msgstr ""
+
+#: templates/tab-settings.php:123
+msgid "One full table name per line, e.g. large log tables you don't need."
+msgstr ""
+
+#: templates/tab-settings.php:131
+msgid "Keeping backups and notifications"
+msgstr ""
+
+#: templates/tab-settings.php:134
+msgid "Keep on this server"
+msgstr ""
+
+#: templates/tab-settings.php:137
+msgid "most recent backups"
+msgstr ""
+
+#: templates/tab-settings.php:138
+msgid "0 = remove the local copy as soon as it is safely uploaded to cloud storage (saves disk space). How many to keep in the cloud is set per storage."
+msgstr ""
+
+#: templates/tab-settings.php:142
+msgid "Email me"
+msgstr ""
+
+#: templates/tab-settings.php:145
+msgid "Only when something goes wrong"
+msgstr ""
+
+#: templates/tab-settings.php:146
+msgid "After every backup"
+msgstr ""
+
+#: templates/tab-settings.php:147
+msgid "Never"
+msgstr ""
+
+#: templates/tab-settings.php:152
+msgid "Email address"
+msgstr ""
+
+#: templates/tab-settings.php:155
+msgid "Leave empty to use the site admin email. Separate several addresses with commas."
+msgstr ""
+
+#: templates/tab-settings.php:164
+msgid "Advanced"
+msgstr ""
+
+#: templates/tab-settings.php:167
+msgid "Low-impact mode"
+msgstr ""
+
+#: templates/tab-settings.php:170
+msgid "Off — finish as fast as possible"
+msgstr ""
+
+#: templates/tab-settings.php:171
+msgid "Light — pause 5 seconds between steps"
+msgstr ""
+
+#: templates/tab-settings.php:172
+msgid "Medium — pause 15 seconds between steps"
+msgstr ""
+
+#: templates/tab-settings.php:173
+msgid "Gentle — pause 30 seconds between steps"
+msgstr ""
+
+#: templates/tab-settings.php:175
+msgid "Gives the server a break between backup steps, so busy or low-cost hosting stays responsive and CPU limits are not hit. Backups of large sites take longer; small sites that finish in one step are not affected. The pause uses no CPU."
+msgstr ""
+
+#: templates/tab-settings.php:179
+msgid "Time per step"
+msgstr ""
+
+#: templates/tab-settings.php:182
+msgid "seconds"
+msgstr ""
+
+#: templates/tab-settings.php:183
+msgid "Backups run in short steps so hosting time limits are never hit. Lower this if backups fail with \"stopped by the server\". It is automatically reduced after a failed step."
+msgstr ""
+
+#: templates/tab-settings.php:187
+msgid "Split files archive every"
+msgstr ""
+
+#: templates/tab-settings.php:190
+msgid "0 = one single .zip file (recommended). Set e.g. 2000 if your storage has a maximum file size. Each part is a complete, separate zip file."
+msgstr ""
+
+#: templates/tab-settings.php:197
+msgid "Save settings"
+msgstr ""
+
+#: templates/tab-storage.php:21
+msgid "Every backup is kept on this server. Add one or more destinations below to also keep a copy somewhere else — this is what saves you if the server itself fails."
+msgstr ""
+
+#: templates/tab-storage.php:27
+#: templates/tab-storage.php:171
+msgid "Name"
+msgstr ""
+
+#: templates/tab-storage.php:29
+msgid "Keeps"
+msgstr ""
+
+#: templates/tab-storage.php:47
+msgid "Paused"
+msgstr ""
+
+#: templates/tab-storage.php:49
+#: templates/tab-storage.php:240
+msgid "Connected"
+msgstr ""
+
+#: templates/tab-storage.php:49
+msgid "Ready"
+msgstr ""
+
+#: templates/tab-storage.php:51
+msgid "Not connected"
+msgstr ""
+
+#: templates/tab-storage.php:51
+msgid "Incomplete"
+msgstr ""
+
+#. translators: %d: number of backups
+#: templates/tab-storage.php:60
+#, php-format
+msgid "last %d backup"
+msgid_plural "last %d backups"
+msgstr[0] ""
+msgstr[1] ""
+
+#: templates/tab-storage.php:63
+msgid "all backups"
+msgstr ""
+
+#: templates/tab-storage.php:67
+msgid "Edit"
+msgstr ""
+
+#: templates/tab-storage.php:68
+#: templates/tab-storage.php:247
+msgid "Test connection"
+msgstr ""
+
+#: templates/tab-storage.php:74
+msgid "Disconnect"
+msgstr ""
+
+#: templates/tab-storage.php:76
+#: templates/tab-storage.php:243
+msgid "Connect"
+msgstr ""
+
+#. translators: %s: storage name
+#: templates/tab-storage.php:112
+#, php-format
+msgid "Edit: %s"
+msgstr ""
+
+#. translators: %s: storage type
+#: templates/tab-storage.php:114
+#, php-format
+msgid "Add %s"
+msgstr ""
+
+#: templates/tab-storage.php:119
+msgid "Setup guide"
+msgstr ""
+
+#: templates/tab-storage.php:190
+msgid "Yes"
+msgstr ""
+
+#: templates/tab-storage.php:199
+msgid "•••••••• (saved — leave empty to keep)"
+msgstr ""
+
+#: templates/tab-storage.php:212
+msgid "Keep"
+msgstr ""
+
+#: templates/tab-storage.php:215
+msgid "most recent backups here (0 = keep all)."
+msgstr ""
+
+#: templates/tab-storage.php:219
+msgid "Active"
+msgstr ""
+
+#: templates/tab-storage.php:221
+msgid "Upload new backups to this storage"
+msgstr ""
+
+#: templates/tab-storage.php:227
+msgid "Save"
+msgstr ""
+
+#: templates/tab-storage.php:241
+msgid "Reconnect"
+msgstr ""
+
+#: templates/tab-storage.php:249
+msgid "Remove this storage? Backups already stored there are not deleted."
+msgstr ""
+
+#: templates/tab-storage.php:252
+msgid "Remove storage"
+msgstr ""

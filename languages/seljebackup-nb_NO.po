@@ -1,0 +1,2149 @@
+# Norwegian (Bokmål) translation for seljeBackup.
+# Copyright (C) 2026 Tormod Seljenes
+# This file is distributed under the MIT license.
+# Reviewed by Tormod Seljenes. New or changed entries are marked fuzzy ("Needs work") until reviewed.
+msgid ""
+msgstr ""
+"Project-Id-Version: seljeBackup 0.9.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/seljebackup\n"
+"POT-Creation-Date: 2026-09-27 20:46+0000\n"
+"PO-Revision-Date: 2026-09-28 17:47+0000\n"
+"Last-Translator: Tormod Seljenes <seljesoft@seljenes.no>\n"
+"Language-Team: Norwegian (Bokmål)\n"
+"Language: nb_NO\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: seljebackup\n"
+"X-Generator: Poedit 3.8\n"
+
+#. Plugin Name of the plugin
+#: seljebackup.php
+#: templates/admin-page.php:33
+msgid "seljeBackup"
+msgstr "seljeBackup"
+
+#. Plugin URI of the plugin
+#: seljebackup.php
+msgid "https://wordpress.org/plugins/seljebackup/"
+msgstr "https://wordpress.org/plugins/seljebackup/"
+
+#. Description of the plugin
+#: seljebackup.php
+msgid "Simple, reliable backups of your WordPress database and files — on demand or on a schedule — to this server, Google Drive, OneDrive, Dropbox, S3-compatible storage or FTP."
+msgstr "Enkle, pålitelige sikkerhetskopier av WordPress-databasen og filene dine – når du vil, eller etter tidsplan. Backup til denne serveren, Google Drive, OneDrive, Dropbox, S3-kompatibel lagring eller FTP."
+
+#. Author of the plugin
+#: seljebackup.php
+msgid "Tormod Seljenes"
+msgstr "Tormod Seljenes"
+
+#. Author URI of the plugin
+#: seljebackup.php
+msgid "https://seljenes.no"
+msgstr "https://seljenes.no"
+
+#: includes/class-swpb-admin.php:54
+#: templates/tab-remote.php:31
+#: templates/tab-remote.php:36
+#: templates/tab-remote.php:41
+#: templates/tab-remote.php:104
+#: templates/tab-remote.php:115
+#: templates/tab-storage.php:152
+msgid "Copy"
+msgstr "Kopier"
+
+#: includes/class-swpb-admin.php:55
+msgid "Copied"
+msgstr "Kopiert"
+
+#: includes/class-swpb-admin.php:56
+msgid "Starting backup…"
+msgstr "Starter sikkerhetskopiering…"
+
+#: includes/class-swpb-admin.php:57
+msgid "Testing…"
+msgstr "Tester…"
+
+#: includes/class-swpb-admin.php:58
+msgid "Cancel the running backup?"
+msgstr "Avbryte sikkerhetskopieringen som pågår?"
+
+#: includes/class-swpb-admin.php:59
+#: includes/engine/class-swpb-runner.php:743
+msgid "Backup finished successfully."
+msgstr "Sikkerhetskopieringen er fullført."
+
+#: includes/class-swpb-admin.php:60
+msgid "Backup finished with warnings:"
+msgstr "Sikkerhetskopieringen ble fullført med advarsler:"
+
+#: includes/class-swpb-admin.php:61
+msgid "Backup failed:"
+msgstr "Sikkerhetskopieringen mislyktes:"
+
+#: includes/class-swpb-admin.php:62
+#: includes/engine/class-swpb-runner.php:769
+msgid "Backup cancelled."
+msgstr "Sikkerhetskopieringen ble avbrutt."
+
+#: includes/class-swpb-admin.php:63
+msgid "View backups"
+msgstr "Vis sikkerhetskopier"
+
+#: includes/class-swpb-admin.php:64
+msgid "Request failed. Please reload the page and try again."
+msgstr "Forespørselen mislyktes. Last inn siden på nytt og prøv igjen."
+
+#: includes/class-swpb-admin.php:65
+msgid "Your host blocks background processing, so the backup only continues while this page is open."
+msgstr "Verten din blokkerer bakgrunnsprosessering, så sikkerhetskopieringen fortsetter bare mens denne siden er åpen."
+
+#: includes/class-swpb-admin.php:66
+msgid "(short pause — low-impact mode)"
+msgstr "(kort pause – skånsom modus)"
+
+#. translators: 1: number of files, 2: size
+#: includes/class-swpb-admin.php:70
+#, php-format
+msgid "Analyzing… %1$s files, %2$s so far"
+msgstr "Analyserer… %1$s filer, %2$s så langt"
+
+#. translators: %s: date and time
+#: includes/class-swpb-admin.php:72
+#, php-format
+msgid "Last analyzed: %s"
+msgstr "Sist analysert: %s"
+
+#: includes/class-swpb-admin.php:73
+msgid "Analyze again"
+msgstr "Analyser på nytt"
+
+#: includes/class-swpb-admin.php:74
+msgid "Site folder"
+msgstr "Nettstedsmappe"
+
+#: includes/class-swpb-admin.php:75
+msgid "Goes into the files backup"
+msgstr "Tas med i filsikkerhetskopien"
+
+#: includes/class-swpb-admin.php:76
+msgid "before compression"
+msgstr "før komprimering"
+
+#: includes/class-swpb-admin.php:77
+#: templates/tab-backups.php:70
+#: templates/tab-settings.php:108
+msgid "Database"
+msgstr "Database"
+
+#. translators: %s: number of files
+#: includes/class-swpb-admin.php:79
+#, php-format
+msgid "%s files"
+msgstr "%s filer"
+
+#: includes/class-swpb-admin.php:80
+msgid "1 file"
+msgstr "1 fil"
+
+#: includes/class-swpb-admin.php:81
+msgid "Tips"
+msgstr "Tips"
+
+#: includes/class-swpb-admin.php:82
+msgid "Folders"
+msgstr "Mapper"
+
+#: includes/class-swpb-admin.php:83
+msgid "Largest files"
+msgstr "Største filer"
+
+#: includes/class-swpb-admin.php:84
+msgid "Largest database tables"
+msgstr "Største databasetabeller"
+
+#. translators: %s: number of rows
+#: includes/class-swpb-admin.php:86
+#, php-format
+msgid "%s rows"
+msgstr "%s rader"
+
+#: includes/class-swpb-admin.php:87
+msgid "(files directly in this folder)"
+msgstr "(filer direkte i denne mappen)"
+
+#: includes/class-swpb-admin.php:88
+msgid "Skip in backups"
+msgstr "Hopp over i sikkerhetskopier"
+
+#: includes/class-swpb-admin.php:89
+msgid "Include again"
+msgstr "Ta med igjen"
+
+#: includes/class-swpb-admin.php:90
+msgid "In backups"
+msgstr "I sikkerhetskopier"
+
+#: includes/class-swpb-admin.php:92
+msgid "seljeBackup's own backups — never included"
+msgstr "seljeBackups egne sikkerhetskopier – tas aldri med"
+
+#: includes/class-swpb-admin.php:93
+msgid "Skipped automatically (cache / other backups / logs)"
+msgstr "Hoppes over automatisk (hurtigbuffer / andre sikkerhetskopier / logger)"
+
+#: includes/class-swpb-admin.php:94
+msgid "Skipped (developer folder)"
+msgstr "Hoppes over (utviklermappe)"
+
+#: includes/class-swpb-admin.php:95
+msgid "Skipped by you"
+msgstr "Hoppet over av deg"
+
+#: includes/class-swpb-admin.php:96
+msgid "WordPress core — not needed, it can be downloaded again"
+msgstr "WordPress-kjernen – trengs ikke, den kan lastes ned på nytt"
+
+#: includes/class-swpb-admin.php:97
+msgid "Not included (outside wp-content — see Settings → Files)"
+msgstr "Ikke med (utenfor wp-content – se Innstillinger → Filer)"
+
+#: includes/class-swpb-admin.php:98
+msgid "Not included (not a table of this site)"
+msgstr "Ikke med (ikke en tabell for dette nettstedet)"
+
+#: includes/class-swpb-admin.php:99
+msgid "Core table — always included"
+msgstr "Kjernetabell – tas alltid med"
+
+#: includes/class-swpb-admin.php:101
+msgid "Your media library (uploads) usually cannot be recreated. Skip it in backups anyway?"
+msgstr "Mediebiblioteket ditt (uploads) kan vanligvis ikke gjenskapes. Hoppe over det i sikkerhetskopier likevel?"
+
+#: includes/class-swpb-admin.php:102
+msgid "Skip this in future backups?"
+msgstr "Hoppe over dette i fremtidige sikkerhetskopier?"
+
+#: includes/class-swpb-admin.php:103
+msgid "The analysis failed. Please try again."
+msgstr "Analysen mislyktes. Prøv igjen."
+
+#: includes/class-swpb-admin.php:104
+msgid "Show subfolders"
+msgstr "Vis undermapper"
+
+#: includes/class-swpb-admin.php:161
+msgid "Great! Now connect your cloud storage below."
+msgstr "Flott! Koble til skylagringen din nedenfor."
+
+#: includes/class-swpb-admin.php:164
+msgid "All set. Backups will run automatically — you can also click \"Back up now\" at any time."
+msgstr "Alt er klart. Sikkerhetskopier kjøres automatisk – du kan også klikke «Ta sikkerhetskopi nå» når som helst."
+
+#: includes/class-swpb-admin.php:172
+msgid "Settings saved."
+msgstr "Innstillingene er lagret."
+
+#: includes/class-swpb-admin.php:184
+msgid "Saved. Now click \"Connect\" to give access to your account."
+msgstr "Lagret. Klikk nå «Koble til» for å gi tilgang til kontoen din."
+
+#: includes/class-swpb-admin.php:186
+msgid "Storage saved. Click \"Test connection\" to check it."
+msgstr "Lagringsstedet er lagret. Klikk «Test tilkoblingen» for å sjekke det."
+
+#: includes/class-swpb-admin.php:193
+msgid "Storage removed. Backups already stored there were not deleted."
+msgstr "Lagringsstedet er fjernet. Sikkerhetskopier som allerede er lagret der, ble ikke slettet."
+
+#: includes/class-swpb-admin.php:209
+msgid "Disconnected."
+msgstr "Frakoblet."
+
+#: includes/class-swpb-admin.php:221
+msgid "New API key created. Copy it now — it will not be shown again."
+msgstr "Ny API-nøkkel er opprettet. Kopier den nå – den vises ikke igjen."
+
+#: includes/class-swpb-admin.php:227
+msgid "API key revoked. Connected dashboards can no longer access this site."
+msgstr "API-nøkkelen er trukket tilbake. Tilkoblede dashbord har ikke lenger tilgang til dette nettstedet."
+
+#: includes/class-swpb-admin.php:233
+msgid "New cron URL created. Update it in your cron service."
+msgstr "Ny cron-URL er opprettet. Oppdater den i cron-tjenesten din."
+
+#: includes/class-swpb-admin.php:239
+msgid "Webhook saved."
+msgstr "Webhooken er lagret."
+
+#: includes/class-swpb-admin.php:257
+msgid "This backup is still running."
+msgstr "Denne sikkerhetskopien kjører fortsatt."
+
+#: includes/class-swpb-admin.php:287
+msgid "Backup deleted, but some cloud copies could not be removed: "
+msgstr "Sikkerhetskopien er slettet, men noen kopier i skyen kunne ikke fjernes: "
+
+#: includes/class-swpb-admin.php:289
+msgid "Backup deleted."
+msgstr "Sikkerhetskopien er slettet."
+
+#: includes/class-swpb-admin.php:300
+msgid "This storage type does not use \"Connect\"."
+msgstr "Denne lagringstypen bruker ikke «Koble til»."
+
+#: includes/class-swpb-admin.php:303
+msgid "Fill in and save the app credentials first."
+msgstr "Fyll ut og lagre app-legitimasjonen først."
+
+#: includes/class-swpb-admin.php:333
+msgid "The connection attempt expired or was invalid. Please click \"Connect\" again."
+msgstr "Tilkoblingsforsøket utløp eller var ugyldig. Klikk «Koble til» igjen."
+
+#. translators: %s: error from the storage provider
+#: includes/class-swpb-admin.php:340
+#, php-format
+msgid "The connection was not completed: %s"
+msgstr "Tilkoblingen ble ikke fullført: %s"
+
+#: includes/class-swpb-admin.php:357
+msgid "Connected! Click \"Test connection\" to check that uploads work."
+msgstr "Tilkoblet! Klikk «Test tilkoblingen» for å sjekke at opplasting fungerer."
+
+#: includes/class-swpb-admin.php:369
+msgid "You are not allowed to download backups."
+msgstr "Du har ikke tillatelse til å laste ned sikkerhetskopier."
+
+#: includes/class-swpb-admin.php:379
+msgid "This backup file is no longer on the server. It may have been removed by the \"keep\" setting; download it from your cloud storage instead."
+msgstr "Denne sikkerhetskopifilen finnes ikke lenger på serveren. Den kan ha blitt fjernet av «Behold»-innstillingen; last den ned fra skylagringen din i stedet."
+
+#: includes/class-swpb-admin.php:439
+msgid "Dashboard"
+msgstr "Kontrollpanel"
+
+#: includes/class-swpb-admin.php:440
+#: seljebackup.php:53
+#: templates/tab-backups.php:12
+msgid "Backups"
+msgstr "Sikkerhetskopier"
+
+#: includes/class-swpb-admin.php:441
+#: templates/tab-storage.php:20
+msgid "Storage"
+msgstr "Lagring"
+
+#: includes/class-swpb-admin.php:442
+msgid "Settings"
+msgstr "Innstillinger"
+
+#: includes/class-swpb-admin.php:443
+msgid "Remote access"
+msgstr "Fjerntilgang"
+
+#. translators: %s: site name
+#: includes/class-swpb-notifier.php:40
+#, php-format
+msgid "[%s] Backup FAILED"
+msgstr "[%s] Sikkerhetskopiering MISLYKTES"
+
+#. translators: %s: site name
+#: includes/class-swpb-notifier.php:43
+#, php-format
+msgid "[%s] Backup finished with warnings"
+msgstr "[%s] Sikkerhetskopiering fullført med advarsler"
+
+#. translators: %s: site name
+#: includes/class-swpb-notifier.php:46
+#, php-format
+msgid "[%s] Backup completed"
+msgstr "[%s] Sikkerhetskopiering fullført"
+
+#. translators: %s: site address
+#: includes/class-swpb-notifier.php:51
+#, php-format
+msgid "Site: %s"
+msgstr "Nettsted: %s"
+
+#. translators: %s: backup type
+#: includes/class-swpb-notifier.php:53
+#, php-format
+msgid "Backup type: %s"
+msgstr "Type sikkerhetskopi: %s"
+
+#. translators: %s: date and time
+#: includes/class-swpb-notifier.php:55
+#, php-format
+msgid "Started: %s"
+msgstr "Startet: %s"
+
+#: includes/class-swpb-notifier.php:58
+msgid "What went wrong:"
+msgstr "Hva som gikk galt:"
+
+#: includes/class-swpb-notifier.php:63
+msgid "Files:"
+msgstr "Filer:"
+
+#: includes/class-swpb-notifier.php:68
+#: templates/tab-backups.php:56
+msgid "failed"
+msgstr "mislyktes"
+
+#: includes/class-swpb-notifier.php:68
+msgid "uploaded"
+msgstr "lastet opp"
+
+#: includes/class-swpb-notifier.php:74
+msgid "Warnings:"
+msgstr "Advarsler:"
+
+#: includes/class-swpb-notifier.php:128
+#: templates/tab-dashboard.php:63
+#: templates/tab-settings.php:60
+msgid "Database only"
+msgstr "Kun database"
+
+#: includes/class-swpb-notifier.php:130
+#: templates/tab-dashboard.php:64
+#: templates/tab-settings.php:61
+msgid "Files only"
+msgstr "Kun filer"
+
+#: includes/class-swpb-notifier.php:132
+#: templates/tab-dashboard.php:62
+#: templates/tab-settings.php:59
+msgid "Database + files"
+msgstr "Database + filer"
+
+#: includes/class-swpb-plugin.php:111
+msgid "Every 5 minutes (seljeBackup)"
+msgstr "Hvert 5. minutt (seljeBackup)"
+
+#: includes/class-swpb-preflight.php:29
+#: includes/class-swpb-preflight.php:30
+msgid "Compression (zlib)"
+msgstr "Komprimering (zlib)"
+
+#: includes/class-swpb-preflight.php:29
+#: includes/class-swpb-preflight.php:33
+msgid "Available."
+msgstr "Tilgjengelig."
+
+#: includes/class-swpb-preflight.php:30
+msgid "The PHP zlib extension is missing. Backups cannot be created until your host enables it."
+msgstr "PHP-utvidelsen zlib mangler. Sikkerhetskopier kan ikke opprettes før verten din aktiverer den."
+
+#: includes/class-swpb-preflight.php:33
+#: includes/class-swpb-preflight.php:34
+msgid "Encryption for stored passwords"
+msgstr "Kryptering av lagrede passord"
+
+#: includes/class-swpb-preflight.php:34
+msgid "Neither sodium nor OpenSSL is available, so cloud storage credentials cannot be saved. Local backups still work."
+msgstr "Verken sodium eller OpenSSL er tilgjengelig, så påloggingsinformasjon for skylagring kan ikke lagres. Lokale sikkerhetskopier fungerer fortsatt."
+
+#: includes/class-swpb-preflight.php:38
+#: includes/class-swpb-preflight.php:43
+msgid "Backup folder"
+msgstr "Sikkerhetskopi mappe"
+
+#. translators: %s: folder path
+#: includes/class-swpb-preflight.php:40
+#, php-format
+msgid "Writable: %s"
+msgstr "Skrivbar: %s"
+
+#. translators: %s: folder path
+#: includes/class-swpb-preflight.php:45
+#, php-format
+msgid "Cannot write to %s. Ask your host to fix the folder permissions."
+msgstr "Kan ikke skrive til %s. Be verten din rette opp mappetillatelsene."
+
+#: includes/class-swpb-preflight.php:52
+#: includes/class-swpb-preflight.php:54
+#: includes/class-swpb-preflight.php:60
+msgid "Free disk space"
+msgstr "Ledig diskplass"
+
+#: includes/class-swpb-preflight.php:52
+msgid "Could not be measured on this host."
+msgstr "Kunne ikke måles på denne verten."
+
+#. translators: %s: free disk space
+#: includes/class-swpb-preflight.php:56
+#, php-format
+msgid "Only %s free. Large backups may fail; consider keeping fewer local backups and using cloud storage."
+msgstr "Bare %s ledig. Store sikkerhetskopier kan mislykkes; vurder å beholde færre lokale sikkerhetskopier og bruke skylagring."
+
+#: includes/class-swpb-preflight.php:63
+msgid "Database size"
+msgstr "Databasestørrelse"
+
+#: includes/class-swpb-preflight.php:67
+#: includes/class-swpb-preflight.php:72
+msgid "PHP time limit"
+msgstr "PHP-tidsgrense"
+
+#. translators: %d: seconds
+#: includes/class-swpb-preflight.php:69
+#, php-format
+msgid "%d seconds. Backups still work, but in very small steps."
+msgstr "%d sekunder. Sikkerhetskopiering fungerer fortsatt, men i svært små steg."
+
+#. translators: %d: seconds
+#: includes/class-swpb-preflight.php:74
+#, php-format
+msgid "%d seconds (backups run in short steps, so this is fine)."
+msgstr "%d sekunder (sikkerhetskopier kjøres i korte steg, så dette er greit)."
+
+#: includes/class-swpb-preflight.php:76
+msgid "Unlimited."
+msgstr "Ubegrenset."
+
+#: includes/class-swpb-preflight.php:79
+#: includes/class-swpb-preflight.php:81
+msgid "Scheduled tasks (WP-Cron)"
+msgstr "Planlagte oppgaver (WP-Cron)"
+
+#: includes/class-swpb-preflight.php:79
+msgid "WP-Cron is disabled on this site. Make sure a server cron job calls wp-cron.php, or add the Cron URL from the \"Remote access\" tab to a free cron service."
+msgstr "WP-Cron er deaktivert på dette nettstedet. Sørg for at en cron-jobb på serveren kaller wp-cron.php, eller legg inn cron-URL-en fra fanen «Fjerntilgang» i en gratis cron-tjeneste."
+
+#: includes/class-swpb-preflight.php:81
+msgid "Enabled. On low-traffic sites, adding the Cron URL (Remote access tab) to a cron service makes schedules more punctual."
+msgstr "Aktivert. På nettsteder med lite trafikk blir tidsplanene mer presise hvis du legger cron-URL-en (fanen Fjerntilgang) inn i en cron-tjeneste."
+
+#: includes/class-swpb-preflight.php:85
+msgid "Multisite"
+msgstr "Multisite"
+
+#: includes/class-swpb-preflight.php:85
+msgid "Multisite networks are not officially supported yet. The whole network database and files are backed up together."
+msgstr "Multisite-nettverk er ikke offisielt støttet ennå. Hele nettverkets database og filer sikkerhetskopieres samlet."
+
+#: includes/class-swpb-preflight.php:89
+msgid "FTP support"
+msgstr "FTP-støtte"
+
+#: includes/class-swpb-preflight.php:89
+msgid "The PHP FTP extension is not installed, so FTP storage is unavailable. All other storage types work."
+msgstr "PHP-utvidelsen for FTP er ikke installert, så FTP-lagring er ikke tilgjengelig. Alle andre lagringstyper fungerer."
+
+#: includes/class-swpb-rest.php:169
+msgid "Missing or invalid API key."
+msgstr "Manglende eller ugyldig API-nøkkel."
+
+#: includes/class-swpb-rest.php:182
+msgid "Invalid cron key."
+msgstr "Ugyldig cron-nøkkel."
+
+#: includes/class-swpb-rest.php:194
+msgid "Too many failed attempts. Try again in 15 minutes."
+msgstr "For mange mislykkede forsøk. Prøv igjen om 15 minutter."
+
+#: includes/class-swpb-rest.php:229
+msgid "Storage destination not found."
+msgstr "Fant ikke lagringsstedet."
+
+#: includes/class-swpb-rest.php:235
+msgid "Fill in the credentials, save, and click \"Connect\" first."
+msgstr "Fyll ut påloggingsinformasjonen, lagre og klikk «Koble til» først."
+
+#: includes/class-swpb-rest.php:236
+msgid "Fill in all required fields and save first."
+msgstr "Fyll ut alle obligatoriske felt og lagre først."
+
+#: includes/class-swpb-rest.php:276
+msgid "Background processing works. Backups continue even if you close this page."
+msgstr "Bakgrunnsprosessering fungerer. Sikkerhetskopieringen fortsetter selv om du lukker denne siden."
+
+#: includes/class-swpb-rest.php:277
+msgid "This server blocks requests to itself. Backups still work while this page is open, and scheduled backups continue via WP-Cron every 5 minutes. For faster scheduled backups, add the Cron URL (Remote access tab) to a cron service."
+msgstr "Denne serveren blokkerer forespørsler til seg selv. Sikkerhetskopiering fungerer fortsatt mens denne siden er åpen, og planlagte sikkerhetskopier fortsetter via WP-Cron hvert 5. minutt. For raskere planlagte sikkerhetskopier kan du legge cron-URL-en (fanen Fjerntilgang) inn i en cron-tjeneste."
+
+#: includes/class-swpb-rest.php:400
+#: templates/tab-backups.php:15
+msgid "No backups yet."
+msgstr "Ingen sikkerhetskopier ennå."
+
+#: includes/class-swpb-rest.php:405
+msgid "The last backup is older than the schedule suggests."
+msgstr "Den siste sikkerhetskopien er eldre enn tidsplanen tilsier."
+
+#: includes/class-swpb-rest.php:410
+msgid "Backups are up to date."
+msgstr "Sikkerhetskopiene er oppdatert."
+
+#. translators: %s: size
+#: includes/class-swpb-size-report.php:290
+#, php-format
+msgid "Other backup plugins keep %s of old backups on this server. seljeBackup already skips them, but they still use disk space — delete them from within that plugin if you no longer need them."
+msgstr "Andre utvidelser for sikkerhetskopiering har %s med gamle sikkerhetskopier på denne serveren. seljeBackup hopper allerede over dem, men de bruker fortsatt diskplass – slett dem fra den aktuelle utvidelsen hvis du ikke lenger trenger dem."
+
+#. translators: %s: size
+#: includes/class-swpb-size-report.php:304
+#, php-format
+msgid "seljeBackup's own backups use %s on this server. With cloud storage connected, you can lower \"Keep on this server\" (Settings) to save space."
+msgstr "seljeBackups egne sikkerhetskopier bruker %s på denne serveren. Med skylagring tilkoblet kan du senke «Behold på denne serveren» (Innstillinger) for å spare plass."
+
+#. translators: 1: folder, 2: size
+#: includes/class-swpb-size-report.php:313
+#, php-format
+msgid "The cache folder %1$s is %2$s. It is skipped in backups; clearing it in your cache plugin frees disk space."
+msgstr "Hurtigbuffermappen %1$s er %2$s. Den hoppes over i sikkerhetskopier; tømmer du den i hurtigbuffer-utvidelsen, frigjøres diskplass."
+
+#. translators: 1: file, 2: size
+#: includes/class-swpb-size-report.php:324
+#, php-format
+msgid "The log file %1$s is %2$s. It is not needed in backups; turn off WP_DEBUG_LOG when you are not debugging and delete the file."
+msgstr "Loggfilen %1$s er %2$s. Den trengs ikke i sikkerhetskopier; slå av WP_DEBUG_LOG når du ikke feilsøker, og slett filen."
+
+#. translators: %s: number of revisions
+#: includes/class-swpb-size-report.php:334
+#, php-format
+msgid "The database holds %s old post revisions. Adding define('WP_POST_REVISIONS', 10); to wp-config.php limits how many are kept per post from now on."
+msgstr "Databasen inneholder %s gamle innleggsrevisjoner. Legger du til define('WP_POST_REVISIONS', 10); i wp-config.php, begrenses hvor mange som beholdes per innlegg fra nå av."
+
+#. translators: %s: number
+#: includes/class-swpb-size-report.php:341
+#, php-format
+msgid "%s expired temporary entries (transients) are still in the database. A database cleanup plugin can remove them safely."
+msgstr "%s utløpte midlertidige oppføringer (transients) ligger fortsatt i databasen. En utvidelse for databaseopprydding kan fjerne dem trygt."
+
+#. translators: 1: table name, 2: size
+#: includes/class-swpb-size-report.php:349
+#, php-format
+msgid "The table %1$s (WooCommerce / Action Scheduler logs) is %2$s. You can exclude it from backups below; old entries can be cleaned under Tools → Scheduled Actions."
+msgstr "Tabellen %1$s (WooCommerce / Action Scheduler-logger) er %2$s. Du kan utelate den fra sikkerhetskopier nedenfor; gamle oppføringer kan ryddes under Verktøy → Planlagte handlinger."
+
+#: includes/class-swpb-size-report.php:358
+msgid "Most of the size is in your media library (uploads). WordPress stores several resized copies of every uploaded image; a media cleanup or image-optimisation plugin can reduce this. Uploads are irreplaceable, so keep them in backups."
+msgstr "Mesteparten av størrelsen er i mediebiblioteket ditt (uploads). WordPress lagrer flere skalerte kopier av hvert opplastede bilde; en utvidelse for medieopprydding eller bildeoptimalisering kan redusere dette. Opplastinger kan ikke erstattes, så behold dem i sikkerhetskopiene."
+
+#: includes/class-swpb-size-report.php:371
+msgid "Invalid path."
+msgstr "Ugyldig sti."
+
+#: includes/class-swpb-size-report.php:387
+msgid "Invalid table name."
+msgstr "Ugyldig tabellnavn."
+
+#. translators: %s: database error message
+#: includes/engine/class-swpb-db-dumper.php:385
+#, php-format
+msgid "Database error while creating the backup: %s"
+msgstr "Databasefeil under oppretting av sikkerhetskopien: %s"
+
+#: includes/engine/class-swpb-file-scanner.php:120
+#: includes/engine/class-swpb-file-scanner.php:231
+msgid "Could not write the temporary file list. Check that the backup folder is writable."
+msgstr "Kunne ikke skrive den midlertidige fillisten. Sjekk at sikkerhetskopimappen er skrivbar."
+
+#: includes/engine/class-swpb-gzip-writer.php:49
+msgid "Could not write the database backup file. Check that the backup folder is writable."
+msgstr "Kunne ikke skrive databasesikkerhetskopien. Sjekk at sikkerhetskopimappen er skrivbar."
+
+#. translators: 1: storage name, 2: error message
+#: includes/engine/class-swpb-retention.php:67
+#, php-format
+msgid "Could not delete an old backup from %1$s: %2$s"
+msgstr "Kunne ikke slette en gammel sikkerhetskopi fra %1$s: %2$s"
+
+#: includes/engine/class-swpb-runner.php:71
+msgid "A backup is already running. Wait for it to finish or cancel it first."
+msgstr "En sikkerhetskopiering pågår allerede. Vent til den er ferdig, eller avbryt den først."
+
+#: includes/engine/class-swpb-runner.php:93
+msgid "Starting…"
+msgstr "Starter…"
+
+#. translators: %s: backup step name
+#: includes/engine/class-swpb-runner.php:203
+#, php-format
+msgid "The server repeatedly stopped the backup during the \"%s\" step. Try lowering \"Time per step\" under Settings → Advanced, or exclude very large files."
+msgstr "Serveren stoppet sikkerhetskopieringen gjentatte ganger under steget «%s». Prøv å senke «Tid per steg» under Innstillinger → Avansert, eller utelat svært store filer."
+
+#: includes/engine/class-swpb-runner.php:210
+msgid "The backup took longer than 12 hours and was stopped."
+msgstr "Sikkerhetskopieringen tok mer enn 12 timer og ble stoppet."
+
+#: includes/engine/class-swpb-runner.php:386
+msgid "The PHP \"zlib\" extension is required to create backups. Ask your host to enable it."
+msgstr "PHP-utvidelsen «zlib» kreves for å opprette sikkerhetskopier. Be verten din aktivere den."
+
+#: includes/engine/class-swpb-runner.php:414
+msgid "Preparing…"
+msgstr "Forbereder…"
+
+#. translators: 1: current table number, 2: total tables
+#: includes/engine/class-swpb-runner.php:427
+#, php-format
+msgid "Backing up database (table %1$d of %2$d)…"
+msgstr "Sikkerhetskopierer databasen (tabell %1$d av %2$d)…"
+
+#. translators: %s: number of files found so far
+#: includes/engine/class-swpb-runner.php:447
+#, php-format
+msgid "Finding files (%s found)…"
+msgstr "Finner filer (%s funnet)…"
+
+#. translators: %d: number of files
+#: includes/engine/class-swpb-runner.php:459
+#, php-format
+msgid "%d unreadable or excluded-by-size files were skipped (see the log)."
+msgstr "%d filer som ikke kunne leses eller var for store, ble hoppet over (se loggen)."
+
+#. translators: 1: needed size, 2: free size
+#: includes/engine/class-swpb-runner.php:466
+#, php-format
+msgid "Not enough free disk space on the server. The backup needs about %1$s but only %2$s is free. Delete old backups, exclude large folders, or choose \"Database only\"."
+msgstr "Ikke nok ledig diskplass på serveren. Sikkerhetskopien trenger omtrent %1$s, men bare %2$s er ledig. Slett gamle sikkerhetskopier, utelat store mapper eller velg «Kun database»."
+
+#: includes/engine/class-swpb-runner.php:472
+msgid "Free disk space is low; the backup may fail if files do not compress well."
+msgstr "Lite ledig diskplass; sikkerhetskopieringen kan mislykkes hvis filene ikke lar seg komprimere godt."
+
+#: includes/engine/class-swpb-runner.php:493
+msgid "The temporary file list is missing. Please start the backup again."
+msgstr "Den midlertidige fillisten mangler. Start sikkerhetskopieringen på nytt."
+
+#. translators: 1: files done, 2: total files
+#: includes/engine/class-swpb-runner.php:564
+#, php-format
+msgid "Compressing files (%1$s of %2$s)…"
+msgstr "Komprimerer filer (%1$s av %2$s)…"
+
+#: includes/engine/class-swpb-runner.php:594
+msgid "Could not move the finished backup into the backup folder."
+msgstr "Kunne ikke flytte den ferdige sikkerhetskopien til sikkerhetskopimappen."
+
+#: includes/engine/class-swpb-runner.php:634
+msgid "Backup created."
+msgstr "Sikkerhetskopien er opprettet."
+
+#: includes/engine/class-swpb-runner.php:663
+msgid "Storage destination or backup file no longer exists."
+msgstr "Lagringsstedet eller sikkerhetskopifilen finnes ikke lenger."
+
+#. translators: 1: file name, 2: storage name
+#: includes/engine/class-swpb-runner.php:669
+#, php-format
+msgid "Uploading %1$s to %2$s…"
+msgstr "Laster opp %1$s til %2$s…"
+
+#. translators: 1: file name, 2: storage name, 3: error
+#: includes/engine/class-swpb-runner.php:697
+#, php-format
+msgid "Could not upload %1$s to %2$s: %3$s"
+msgstr "Kunne ikke laste opp %1$s til %2$s: %3$s"
+
+#: includes/engine/class-swpb-runner.php:726
+msgid "Removing old backups…"
+msgstr "Fjerner gamle sikkerhetskopier…"
+
+#: includes/engine/class-swpb-runner.php:742
+msgid "Backup finished with warnings."
+msgstr "Sikkerhetskopieringen ble fullført med advarsler."
+
+#: includes/engine/class-swpb-runner.php:756
+msgid "Backup failed."
+msgstr "Sikkerhetskopieringen mislyktes."
+
+#: includes/engine/class-swpb-scheduler.php:100
+msgid "Automatic backups are off."
+msgstr "Automatisk sikkerhetskopiering er av."
+
+#. translators: 1: date and time, 2: relative time like "5 hours"
+#: includes/engine/class-swpb-scheduler.php:104
+#, php-format
+msgid "Next automatic backup: %1$s (in %2$s)"
+msgstr "Neste automatiske sikkerhetskopi: %1$s (om %2$s)"
+
+#: includes/engine/class-swpb-zip-writer.php:53
+msgid "Could not write the files archive. Check that the backup folder is writable and has free space."
+msgstr "Kunne ikke skrive filarkivet. Sjekk at sikkerhetskopimappen er skrivbar og har ledig plass."
+
+#: includes/storage/class-swpb-destinations.php:71
+#: includes/storage/class-swpb-destinations.php:171
+msgid "Unknown storage type."
+msgstr "Ukjent lagringstype."
+
+#: includes/storage/class-swpb-destinations.php:100
+msgid "This server cannot encrypt passwords (sodium/OpenSSL missing), so they cannot be stored safely."
+msgstr "Denne serveren kan ikke kryptere passord (sodium/OpenSSL mangler), så de kan ikke lagres trygt."
+
+#: includes/storage/class-swpb-storage-dropbox.php:30
+msgid "App key"
+msgstr "App key"
+
+#: includes/storage/class-swpb-storage-dropbox.php:33
+msgid "From the Settings tab of your app in the Dropbox App Console. The App secret is not needed."
+msgstr "Fra fanen Settings for appen din i Dropbox App Console. App secret trengs ikke."
+
+#: includes/storage/class-swpb-storage-dropbox.php:36
+msgid "Folder inside the app folder"
+msgstr "Mappe inne i app-mappen"
+
+#: includes/storage/class-swpb-storage-dropbox.php:39
+msgid "Backups are stored in Dropbox/Apps/<App folder name>/<this folder>. {site} is replaced with this site's address, so several sites can share one app."
+msgstr "Sikkerhetskopier lagres i Dropbox/Apps/<App folder name>/<denne mappen>. {site} erstattes med adressen til dette nettstedet, så flere nettsteder kan dele én app."
+
+#: includes/storage/class-swpb-storage-dropbox.php:47
+msgid "1. Create the app"
+msgstr "1. Create the app"
+
+#: includes/storage/class-swpb-storage-dropbox.php:48
+msgid "Go to dropbox.com/developers/apps and click \"Create app\"."
+msgstr "Gå til dropbox.com/developers/apps og klikk «Create app»."
+
+#: includes/storage/class-swpb-storage-dropbox.php:49
+msgid "\"Choose an API\": select \"Scoped access\"."
+msgstr "«Choose an API»: velg «Scoped access»."
+
+#: includes/storage/class-swpb-storage-dropbox.php:50
+msgid "\"Choose the type of access you need\": select \"App folder\". seljeBackup can then only reach its own folder, never the rest of your Dropbox."
+msgstr "«Choose the type of access you need»: velg «App folder». seljeBackup får da bare tilgang til sin egen mappe, aldri resten av Dropboxen din."
+
+#: includes/storage/class-swpb-storage-dropbox.php:51
+msgid "\"Name your app\": any name that is unique on Dropbox, for example \"seljeBackup-yourname\". Click \"Create app\". Already have an app from another site? Skip this part and reuse it."
+msgstr "«Name your app»: et hvilket som helst navn som er unikt på Dropbox, for eksempel «seljeBackup-dittnavn». Klikk «Create app». Har du allerede en app fra et annet nettsted? Hopp over denne delen og bruk den på nytt."
+
+#: includes/storage/class-swpb-storage-dropbox.php:53
+msgid "2. Settings tab (top to bottom)"
+msgstr "2. Fanen Settings (ovenfra og ned)"
+
+#: includes/storage/class-swpb-storage-dropbox.php:54
+msgid "Status: leave it at \"Development\". Only you connect to the app, so you never need \"Apply for production\"."
+msgstr "Status: la den stå på «Development». Bare du kobler til appen, så du trenger aldri «Apply for production»."
+
+#: includes/storage/class-swpb-storage-dropbox.php:55
+msgid "Development users: leave it at \"Only you\"."
+msgstr "Development users: la den stå på «Only you»."
+
+#: includes/storage/class-swpb-storage-dropbox.php:56
+msgid "Permission type: must say \"Scoped App (App Folder)\". If it says \"Full Dropbox\", create a new app and choose \"App folder\"."
+msgstr "Permission type: må være «Scoped App (App Folder)». Står det «Full Dropbox», oppretter du en ny app og velger «App folder»."
+
+#: includes/storage/class-swpb-storage-dropbox.php:57
+msgid "App folder name: the folder your backups go into, under Dropbox → Apps. Change it if you like."
+msgstr "App folder name: mappen sikkerhetskopiene havner i, under Dropbox → Apps. Endre den hvis du vil."
+
+#: includes/storage/class-swpb-storage-dropbox.php:58
+msgid "App key: copy it into the \"App key\" field in this form. The App secret is not used by seljeBackup; keep it private."
+msgstr "App key: kopier den inn i feltet «App key» i dette skjemaet. App secret brukes ikke av seljeBackup; hold den privat."
+
+#: includes/storage/class-swpb-storage-dropbox.php:59
+msgid "OAuth 2 → Redirect URIs: paste exactly {redirect} and click \"Add\". Backing up several sites? Add the redirect URI of every site here and use the same App key on all of them."
+msgstr "OAuth 2 → Redirect URIs: lim inn nøyaktig {redirect} og klikk «Add». Sikkerhetskopierer du flere nettsteder? Legg til redirect-URI-en for hvert nettsted her, og bruk samme App key på alle."
+
+#: includes/storage/class-swpb-storage-dropbox.php:60
+msgid "Allow public clients (Implicit Grant & PKCE): must be \"Allow\" (the default). seljeBackup connects without the App secret, which only works when this is allowed."
+msgstr "Allow public clients (Implicit Grant & PKCE): må være «Allow» (standard). seljeBackup kobler til uten App secret, og det fungerer bare når dette er tillatt."
+
+#: includes/storage/class-swpb-storage-dropbox.php:61
+msgid "Generated access token, Chooser / Saver / Embedder domains and Webhooks: leave them empty. They are not needed."
+msgstr "Generated access token, Chooser / Saver / Embedder domains og Webhooks: la dem stå tomme. De trengs ikke."
+
+#: includes/storage/class-swpb-storage-dropbox.php:63
+msgid "3. Permissions tab"
+msgstr "3. Fanen Permissions"
+
+#: includes/storage/class-swpb-storage-dropbox.php:64
+msgid "Tick only files.content.write. Leave everything else as it is (account_info.read is already ticked; if Dropbox ticks related permissions automatically, that is fine)."
+msgstr "Kryss bare av for files.content.write. La alt annet være som det er (account_info.read er allerede avkrysset; hvis Dropbox krysser av for relaterte tillatelser automatisk, er det greit)."
+
+#: includes/storage/class-swpb-storage-dropbox.php:65
+msgid "Click \"Submit\" at the bottom of the page. Permissions changed after connecting only take effect after you click \"Reconnect\" in seljeBackup."
+msgstr "Klikk «Submit» nederst på siden. Tillatelser som endres etter tilkobling, gjelder først etter at du klikker «Koble til på nytt» i seljeBackup."
+
+#: includes/storage/class-swpb-storage-dropbox.php:66
+msgid "The Branding and Analytics tabs are optional and not needed."
+msgstr "Fanene Branding og Analytics er valgfrie og trengs ikke."
+
+#: includes/storage/class-swpb-storage-dropbox.php:68
+msgid "4. In this form"
+msgstr "4. I dette skjemaet"
+
+#: includes/storage/class-swpb-storage-dropbox.php:69
+msgid "Paste the App key, click \"Save\", then \"Connect\" and approve access in Dropbox. Finish with \"Test connection\"."
+msgstr "Lim inn App key, klikk «Lagre», deretter «Koble til», og godkjenn tilgangen i Dropbox. Avslutt med «Test tilkoblingen»."
+
+#: includes/storage/class-swpb-storage-dropbox.php:83
+msgid "Dropbox only accepts redirect URIs that start with https:// (except localhost), and this site uses http://. Enable HTTPS for the site first (on a Local test site: SSL → Trust, then change both addresses under Settings → General to https://) and reload this page."
+msgstr "Dropbox godtar bare redirect-URI-er som begynner med https:// (unntatt localhost), og dette nettstedet bruker http://. Aktiver HTTPS for nettstedet først (på et Local-testnettsted: SSL → Trust, og endre deretter begge adressene under Innstillinger → Generelt til https://), og last inn denne siden på nytt."
+
+#: includes/storage/class-swpb-storage-dropbox.php:123
+msgid "Dropbox (step 1 of 3: reading your account)"
+msgstr "Dropbox (steg 1 av 3: leser kontoen din)"
+
+#: includes/storage/class-swpb-storage-dropbox.php:137
+msgid "Dropbox (step 2 of 3: uploading a test file)"
+msgstr "Dropbox (steg 2 av 3: laster opp en testfil)"
+
+#: includes/storage/class-swpb-storage-dropbox.php:142
+msgid "Step 3 of 3 (deleting the test file) failed:"
+msgstr "Steg 3 av 3 (sletter testfilen) mislyktes:"
+
+#. translators: 1: account name, 2: folder
+#: includes/storage/class-swpb-storage-dropbox.php:147
+#, php-format
+msgid "Connected as %1$s. Backups go to Apps/<app name>%2$s."
+msgstr "Tilkoblet som %1$s. Sikkerhetskopier lagres i Apps/<appnavn>%2$s."
+
+#: includes/storage/class-swpb-storage-dropbox.php:232
+msgid "Dropbox upload session expired; the upload will restart."
+msgstr "Dropbox-opplastingsøkten utløp; opplastingen starter på nytt."
+
+#: includes/storage/class-swpb-storage-ftp.php:22
+msgid "FTP / FTPS"
+msgstr "FTP / FTPS"
+
+#: includes/storage/class-swpb-storage-ftp.php:32
+msgid "The PHP FTP extension is not installed on this server."
+msgstr "PHP-utvidelsen for FTP er ikke installert på denne serveren."
+
+#: includes/storage/class-swpb-storage-ftp.php:39
+msgid "Host"
+msgstr "Vert"
+
+#: includes/storage/class-swpb-storage-ftp.php:45
+msgid "Port"
+msgstr "Port"
+
+#: includes/storage/class-swpb-storage-ftp.php:50
+msgid "Username"
+msgstr "Brukernavn"
+
+#: includes/storage/class-swpb-storage-ftp.php:55
+msgid "Password"
+msgstr "Passord"
+
+#: includes/storage/class-swpb-storage-ftp.php:58
+msgid "Stored encrypted."
+msgstr "Lagres kryptert."
+
+#: includes/storage/class-swpb-storage-ftp.php:61
+msgid "Remote folder"
+msgstr "Ekstern mappe"
+
+#: includes/storage/class-swpb-storage-ftp.php:64
+msgid "Relative to the FTP user's home folder. Created automatically."
+msgstr "Relativ til FTP-brukerens hjemmemappe. Opprettes automatisk."
+
+#: includes/storage/class-swpb-storage-ftp.php:67
+msgid "Use FTPS (explicit TLS)"
+msgstr "Bruk FTPS (eksplisitt TLS)"
+
+#: includes/storage/class-swpb-storage-ftp.php:70
+msgid "Encrypts the password and data in transit. Turn off only if your server does not support it."
+msgstr "Krypterer passordet og dataene under overføring. Slå det bare av hvis serveren din ikke støtter det."
+
+#: includes/storage/class-swpb-storage-ftp.php:73
+msgid "Passive mode"
+msgstr "Passiv modus"
+
+#: includes/storage/class-swpb-storage-ftp.php:76
+msgid "Recommended; works through most firewalls."
+msgstr "Anbefalt; fungerer gjennom de fleste brannmurer."
+
+#: includes/storage/class-swpb-storage-ftp.php:84
+msgid "Create an FTP account on the receiving server or NAS, ideally limited to one folder."
+msgstr "Opprett en FTP-konto på mottakerserveren eller NAS-en, helst begrenset til én mappe."
+
+#: includes/storage/class-swpb-storage-ftp.php:85
+msgid "Enter host, username and password, save and click \"Test connection\"."
+msgstr "Skriv inn vert, brukernavn og passord, lagre og klikk «Test tilkoblingen»."
+
+#: includes/storage/class-swpb-storage-ftp.php:86
+msgid "Plain FTP sends your password unencrypted — prefer FTPS, or use S3-compatible storage instead."
+msgstr "Vanlig FTP sender passordet ditt ukryptert – bruk heller FTPS, eller S3-kompatibel lagring."
+
+#: includes/storage/class-swpb-storage-ftp.php:100
+msgid "Connected, but could not write to the remote folder. Check the folder permissions."
+msgstr "Tilkoblet, men kunne ikke skrive til den eksterne mappen. Sjekk mappetillatelsene."
+
+#. translators: %s: remote folder
+#: includes/storage/class-swpb-storage-ftp.php:109
+#, php-format
+msgid "Connected. Backups go to \"%s\"."
+msgstr "Tilkoblet. Sikkerhetskopier lagres i «%s»."
+
+#: includes/storage/class-swpb-storage-ftp.php:145
+#: includes/storage/class-swpb-storage-ftp.php:179
+msgid "FTP upload failed. Check free space and permissions on the FTP server."
+msgstr "FTP-opplastingen mislyktes. Sjekk ledig plass og tillatelser på FTP-serveren."
+
+#: includes/storage/class-swpb-storage-ftp.php:153
+msgid "The uploaded file size does not match; the FTP upload will restart."
+msgstr "Størrelsen på den opplastede filen stemmer ikke; FTP-opplastingen starter på nytt."
+
+#: includes/storage/class-swpb-storage-ftp.php:195
+msgid "FTPS is not available in this PHP installation. Turn off FTPS or use another storage type."
+msgstr "FTPS er ikke tilgjengelig i denne PHP-installasjonen. Slå av FTPS eller bruk en annen lagringstype."
+
+#. translators: %s: host name
+#: includes/storage/class-swpb-storage-ftp.php:203
+#, php-format
+msgid "Could not connect to the FTP server %s."
+msgstr "Kunne ikke koble til FTP-serveren %s."
+
+#: includes/storage/class-swpb-storage-ftp.php:207
+msgid "FTP login failed. Check the username and password."
+msgstr "FTP-innloggingen mislyktes. Sjekk brukernavnet og passordet."
+
+#: includes/storage/class-swpb-storage-gdrive.php:32
+msgid "Client ID"
+msgstr "Client ID"
+
+#: includes/storage/class-swpb-storage-gdrive.php:35
+msgid "From Google Cloud Console → APIs & Services → Credentials → OAuth 2.0 Client IDs."
+msgstr "Fra Google Cloud Console → APIs & Services → Credentials → OAuth 2.0 Client IDs."
+
+#: includes/storage/class-swpb-storage-gdrive.php:38
+msgid "Client secret"
+msgstr "Client secret"
+
+#: includes/storage/class-swpb-storage-gdrive.php:41
+msgid "Shown next to the Client ID. Stored encrypted."
+msgstr "Vises ved siden av Client ID. Lagres kryptert."
+
+#: includes/storage/class-swpb-storage-gdrive.php:44
+msgid "Folder name in Google Drive"
+msgstr "Mappenavn i Google Drive"
+
+#: includes/storage/class-swpb-storage-gdrive.php:47
+msgid "Created automatically in the root of your Drive. {site} is replaced with this site's address."
+msgstr "Opprettes automatisk øverst i Google Drive. {site} erstattes med adressen til dette nettstedet."
+
+#: includes/storage/class-swpb-storage-gdrive.php:55
+msgid "Go to console.cloud.google.com and create a project (or pick an existing one)."
+msgstr "Gå til console.cloud.google.com og opprett et prosjekt (eller velg et eksisterende)."
+
+#: includes/storage/class-swpb-storage-gdrive.php:56
+msgid "APIs & Services → Library: search for \"Google Drive API\" and click Enable."
+msgstr "APIs & Services → Library: søk etter «Google Drive API» og klikk Enable."
+
+#: includes/storage/class-swpb-storage-gdrive.php:57
+msgid "APIs & Services → OAuth consent screen (Google Auth Platform): choose \"External\", fill in an app name and your email. Under Data access / Scopes add \".../auth/drive.file\"."
+msgstr "APIs & Services → OAuth consent screen (Google Auth Platform): velg «External», fyll inn et appnavn og e-postadressen din. Under Data access / Scopes legger du til «.../auth/drive.file»."
+
+#: includes/storage/class-swpb-storage-gdrive.php:58
+msgid "IMPORTANT: under Audience, click \"Publish app\" (status \"In production\"). Apps left in \"Testing\" lose access after 7 days, which would stop your scheduled backups. drive.file is a non-sensitive scope, so no Google review is needed."
+msgstr "VIKTIG: under Audience klikker du «Publish app» (status «In production»). Apper som står i «Testing», mister tilgangen etter 7 dager, og da stopper de planlagte sikkerhetskopiene dine. drive.file er et ikke-sensitivt omfang (scope), så Google trenger ikke å godkjenne noe."
+
+#: includes/storage/class-swpb-storage-gdrive.php:59
+msgid "APIs & Services → Credentials → Create credentials → OAuth client ID → type \"Web application\"."
+msgstr "APIs & Services → Credentials → Create credentials → OAuth client ID → type «Web application»."
+
+#: includes/storage/class-swpb-storage-gdrive.php:60
+msgid "Under \"Authorized redirect URIs\" add exactly: {redirect}"
+msgstr "Under «Authorized redirect URIs» legger du til nøyaktig: {redirect}"
+
+#: includes/storage/class-swpb-storage-gdrive.php:61
+msgid "Copy the Client ID and Client secret into this form, save, then click \"Connect\"."
+msgstr "Kopier Client ID og Client secret inn i dette skjemaet, lagre, og klikk deretter «Koble til»."
+
+#: includes/storage/class-swpb-storage-gdrive.php:62
+msgid "Backing up more sites? Reuse the same Google project and OAuth client: add the redirect URI of every site under Authorized redirect URIs and use the same Client ID and secret everywhere."
+msgstr "Sikkerhetskopierer du flere nettsteder? Bruk samme Google-prosjekt og OAuth-klient: legg til redirect-URI-en for hvert nettsted under Authorized redirect URIs, og bruk samme Client ID og secret overalt."
+
+#. translators: %s: free space
+#: includes/storage/class-swpb-storage-gdrive.php:113
+#: includes/storage/class-swpb-storage-onedrive.php:124
+#, php-format
+msgid "(%s free)"
+msgstr "(%s ledig)"
+
+#. translators: 1: Google account email, 2: folder name
+#: includes/storage/class-swpb-storage-gdrive.php:119
+#, php-format
+msgid "Connected as %1$s. Backups go to the folder \"%2$s\"."
+msgstr "Tilkoblet som %1$s. Sikkerhetskopier lagres i mappen «%2$s»."
+
+#: includes/storage/class-swpb-storage-gdrive.php:183
+msgid "Google Drive upload session expired; the upload will restart."
+msgstr "Google Drive-opplastingsøkten utløp; opplastingen starter på nytt."
+
+#: includes/storage/class-swpb-storage-oauth.php:105
+msgid "The provider did not return a long-lived (refresh) token, so automatic backups would stop working after an hour. Remove the app's access in your account settings and connect again."
+msgstr "Leverandøren returnerte ikke et langvarig token (refresh token), så automatiske sikkerhetskopier ville sluttet å fungere etter en time. Fjern appens tilgang i kontoinnstillingene dine og koble til på nytt."
+
+#. translators: %s: storage name
+#: includes/storage/class-swpb-storage-oauth.php:125
+#, php-format
+msgid "%s is not connected. Open the Storage tab and click \"Connect\"."
+msgstr "%s er ikke tilkoblet. Åpne fanen Lagring og klikk «Koble til»."
+
+#. translators: %s: storage name
+#: includes/storage/class-swpb-storage-oauth.php:165
+#, php-format
+msgid "Access to %s has expired or was revoked (for Google: apps left in \"Testing\" expire after 7 days). Open the Storage tab and click \"Connect\" again."
+msgstr "Tilgangen til %s har utløpt eller er trukket tilbake (for Google: apper som står i «Testing», utløper etter 7 dager). Åpne fanen Lagring og klikk «Koble til» igjen."
+
+#. translators: 1: storage name, 2: error from the provider
+#: includes/storage/class-swpb-storage-oauth.php:172
+#, php-format
+msgid "%1$s did not accept the app credentials (%2$s). Check the Client ID / App key and secret, and that the redirect URI is registered exactly as shown in the setup guide."
+msgstr "%1$s godtok ikke app-legitimasjonen (%2$s). Sjekk Client ID / App key og secret, og at redirect-URI-en er registrert nøyaktig slik den vises i oppsettsveiledningen."
+
+#: includes/storage/class-swpb-storage-onedrive.php:28
+msgid "Application (client) ID"
+msgstr "Application (client) ID"
+
+#: includes/storage/class-swpb-storage-onedrive.php:31
+msgid "From the Overview page of your app registration in the Microsoft Entra admin center / Azure portal."
+msgstr "Fra Overview-siden for appregistreringen din i Microsoft Entra admin center / Azure-portalen."
+
+#: includes/storage/class-swpb-storage-onedrive.php:34
+msgid "Client secret (value)"
+msgstr "Client secret (value)"
+
+#: includes/storage/class-swpb-storage-onedrive.php:37
+msgid "Certificates & secrets → New client secret → copy the \"Value\" (not the Secret ID). Stored encrypted. Note its expiry date: you must create a new secret and reconnect before it expires."
+msgstr "Certificates & secrets → New client secret → kopier «Value» (ikke Secret ID). Lagres kryptert. Merk deg utløpsdatoen: du må opprette en ny secret og koble til på nytt før den utløper."
+
+#: includes/storage/class-swpb-storage-onedrive.php:40
+msgid "Account type"
+msgstr "Kontotype"
+
+#: includes/storage/class-swpb-storage-onedrive.php:44
+msgid "Personal and work/school accounts (common)"
+msgstr "Personlige kontoer og jobb-/skolekontoer (common)"
+
+#: includes/storage/class-swpb-storage-onedrive.php:45
+msgid "Personal Microsoft accounts only (consumers)"
+msgstr "Bare personlige Microsoft-kontoer (consumers)"
+
+#: includes/storage/class-swpb-storage-onedrive.php:46
+msgid "Work/school accounts only (organizations)"
+msgstr "Bare jobb-/skolekontoer (organizations)"
+
+#: includes/storage/class-swpb-storage-onedrive.php:48
+msgid "Must match \"Supported account types\" in your app registration."
+msgstr "Må samsvare med «Supported account types» i appregistreringen din."
+
+#: includes/storage/class-swpb-storage-onedrive.php:51
+msgid "Folder path in OneDrive"
+msgstr "Mappesti i OneDrive"
+
+#: includes/storage/class-swpb-storage-onedrive.php:54
+msgid "Created automatically. {site} is replaced with this site's address."
+msgstr "Opprettes automatisk. {site} erstattes med adressen til dette nettstedet."
+
+#: includes/storage/class-swpb-storage-onedrive.php:62
+msgid "Sign in to entra.microsoft.com (or portal.azure.com) with any Microsoft account → App registrations → New registration."
+msgstr "Logg inn på entra.microsoft.com (eller portal.azure.com) med en hvilken som helst Microsoft-konto → App registrations → New registration."
+
+#: includes/storage/class-swpb-storage-onedrive.php:63
+msgid "Name: anything, e.g. \"My site backups\". Supported account types: \"Accounts in any organizational directory and personal Microsoft accounts\" (or personal only)."
+msgstr "Name: hva som helst, f.eks. «Sikkerhetskopier for nettstedet mitt». Supported account types: «Accounts in any organizational directory and personal Microsoft accounts» (eller bare personlige)."
+
+#: includes/storage/class-swpb-storage-onedrive.php:64
+msgid "Redirect URI: platform \"Web\", value exactly: {redirect}"
+msgstr "Redirect URI: plattform «Web», verdi nøyaktig: {redirect}"
+
+#: includes/storage/class-swpb-storage-onedrive.php:65
+msgid "After creating: API permissions → Add a permission → Microsoft Graph → Delegated → add \"Files.ReadWrite\" and \"offline_access\"."
+msgstr "Etter opprettelsen: API permissions → Add a permission → Microsoft Graph → Delegated → legg til «Files.ReadWrite» og «offline_access»."
+
+#: includes/storage/class-swpb-storage-onedrive.php:66
+msgid "Certificates & secrets → New client secret (choose the longest expiry) → copy the Value."
+msgstr "Certificates & secrets → New client secret (velg lengst mulig utløpstid) → kopier Value."
+
+#: includes/storage/class-swpb-storage-onedrive.php:67
+msgid "Copy the Application (client) ID from Overview and the secret Value into this form, save, then click \"Connect\"."
+msgstr "Kopier Application (client) ID fra Overview og Value for secret inn i dette skjemaet, lagre, og klikk deretter «Koble til»."
+
+#: includes/storage/class-swpb-storage-onedrive.php:68
+msgid "Backing up more sites? Reuse the same app registration: add the redirect URI of every site under Authentication and use the same ID and secret everywhere."
+msgstr "Sikkerhetskopierer du flere nettsteder? Bruk samme appregistrering: legg til redirect-URI-en for hvert nettsted under Authentication, og bruk samme ID og secret overalt."
+
+#. translators: 1: account name, 2: folder path
+#: includes/storage/class-swpb-storage-onedrive.php:129
+#, php-format
+msgid "Connected to the OneDrive of %1$s. Backups go to \"%2$s\"."
+msgstr "Koblet til OneDrive for %1$s. Sikkerhetskopier lagres i «%2$s»."
+
+#: includes/storage/class-swpb-storage-onedrive.php:185
+msgid "OneDrive upload session expired; the upload will restart."
+msgstr "OneDrive-opplastingsøkten utløp; opplastingen starter på nytt."
+
+#. translators: %d: HTTP status code
+#: includes/storage/class-swpb-storage-onedrive.php:228
+#, php-format
+msgid "OneDrive: could not check the backup folder (HTTP %d)."
+msgstr "OneDrive: kunne ikke sjekke sikkerhetskopimappen (HTTP %d)."
+
+#: includes/storage/class-swpb-storage-s3.php:20
+msgid "S3 Compatible"
+msgstr "S3-kompatibel"
+
+#: includes/storage/class-swpb-storage-s3.php:27
+msgid "Endpoint"
+msgstr "Endepunkt"
+
+#: includes/storage/class-swpb-storage-s3.php:30
+msgid "Leave empty for Amazon S3. Examples: s3.eu-central-003.backblazeb2.com (Backblaze B2), s3.eu-central-1.wasabisys.com (Wasabi), <account-id>.r2.cloudflarestorage.com (Cloudflare R2), fra1.digitaloceanspaces.com (DigitalOcean)."
+msgstr "La stå tomt for Amazon S3. Eksempler: s3.eu-central-003.backblazeb2.com (Backblaze B2), s3.eu-central-1.wasabisys.com (Wasabi), <account-id>.r2.cloudflarestorage.com (Cloudflare R2), fra1.digitaloceanspaces.com (DigitalOcean)."
+
+#: includes/storage/class-swpb-storage-s3.php:33
+msgid "Region"
+msgstr "Region"
+
+#: includes/storage/class-swpb-storage-s3.php:37
+msgid "For example eu-north-1 (AWS Stockholm), eu-central-003 (B2), auto (Cloudflare R2)."
+msgstr "For eksempel eu-north-1 (AWS Stockholm), eu-central-003 (B2), auto (Cloudflare R2)."
+
+#: includes/storage/class-swpb-storage-s3.php:40
+msgid "Bucket"
+msgstr "Bøtte (bucket)"
+
+#: includes/storage/class-swpb-storage-s3.php:43
+msgid "The bucket must already exist. Keep it private."
+msgstr "Bøtten må finnes fra før. Hold den privat."
+
+#: includes/storage/class-swpb-storage-s3.php:46
+msgid "Access key ID"
+msgstr "Tilgangsnøkkel-ID (Access key ID)"
+
+#: includes/storage/class-swpb-storage-s3.php:49
+msgid "Called \"keyID\" in Backblaze B2."
+msgstr "Kalles «keyID» i Backblaze B2."
+
+#: includes/storage/class-swpb-storage-s3.php:52
+msgid "Secret access key"
+msgstr "Hemmelig tilgangsnøkkel (Secret access key)"
+
+#: includes/storage/class-swpb-storage-s3.php:55
+msgid "Called \"applicationKey\" in Backblaze B2. Stored encrypted."
+msgstr "Kalles «applicationKey» i Backblaze B2. Lagres kryptert."
+
+#: includes/storage/class-swpb-storage-s3.php:58
+msgid "Folder (key prefix)"
+msgstr "Mappe (nøkkelprefiks)"
+
+#: includes/storage/class-swpb-storage-s3.php:61
+msgid "{site} is replaced with this site's address."
+msgstr "{site} erstattes med adressen til dette nettstedet."
+
+#: includes/storage/class-swpb-storage-s3.php:64
+msgid "Use path-style URLs"
+msgstr "Bruk URL-er i sti-stil (path-style)"
+
+#: includes/storage/class-swpb-storage-s3.php:67
+msgid "Needed for MinIO and some self-hosted servers. Leave off for AWS, B2, Wasabi and R2."
+msgstr "Trengs for MinIO og enkelte egne servere. La det være av for AWS, B2, Wasabi og R2."
+
+#: includes/storage/class-swpb-storage-s3.php:75
+msgid "Create a private bucket in your provider's console (Amazon S3, Backblaze B2, Wasabi, Cloudflare R2, …)."
+msgstr "Opprett en privat bøtte i leverandørens konsoll (Amazon S3, Backblaze B2, Wasabi, Cloudflare R2, …)."
+
+#: includes/storage/class-swpb-storage-s3.php:76
+msgid "Create an access key limited to that bucket with read, write, list and delete permissions (AWS: an IAM user with a policy for s3:PutObject, s3:GetObject, s3:DeleteObject, s3:ListBucket on the bucket)."
+msgstr "Opprett en tilgangsnøkkel som er begrenset til den bøtten, med tillatelse til å lese, skrive, liste og slette (AWS: en IAM-bruker med en policy for s3:PutObject, s3:GetObject, s3:DeleteObject, s3:ListBucket på bøtten)."
+
+#: includes/storage/class-swpb-storage-s3.php:77
+msgid "Enter the endpoint (empty for AWS), region, bucket and keys here, save and click \"Test connection\"."
+msgstr "Skriv inn endepunktet (tomt for AWS), region, bøtte og nøkler her, lagre og klikk «Test tilkoblingen»."
+
+#: includes/storage/class-swpb-storage-s3.php:78
+msgid "Tip: Backblaze B2 and Wasabi are inexpensive options for backups. Add a lifecycle rule that aborts incomplete multipart uploads after a few days."
+msgstr "Tips: Backblaze B2 og Wasabi er rimelige alternativer for sikkerhetskopier. Legg til en livssyklusregel som avbryter ufullstendige flerdelte opplastinger etter noen dager."
+
+#. translators: 1: bucket, 2: folder
+#: includes/storage/class-swpb-storage-s3.php:96
+#, php-format
+msgid "Connected. Backups go to bucket \"%1$s\", folder \"%2$s\"."
+msgstr "Tilkoblet. Sikkerhetskopier lagres i bøtten «%1$s», mappen «%2$s»."
+
+#. translators: %s: error message
+#: includes/storage/class-swpb-storage.php:135
+#, php-format
+msgid "Network error: %s"
+msgstr "Nettverksfeil: %s"
+
+#. translators: 1: service name, 2: permission name
+#: includes/storage/class-swpb-storage.php:167
+#, php-format
+msgid "%1$s: the app is missing the permission \"%2$s\". Tick it on the Permissions tab of your app, click Submit, then click \"Reconnect\" here."
+msgstr "%1$s: appen mangler tillatelsen «%2$s». Kryss av for den på Permissions-fanen for appen din, klikk Submit, og klikk deretter «Koble til på nytt» her."
+
+#: includes/storage/class-swpb-storage.php:196
+msgid "The connection has expired or was revoked — click \"Connect\" again."
+msgstr "Tilkoblingen har utløpt eller er trukket tilbake – klikk «Koble til» igjen."
+
+#: includes/storage/class-swpb-storage.php:198
+msgid "Access denied — check the permissions of the app/keys."
+msgstr "Tilgang nektet – sjekk tillatelsene til appen/nøklene."
+
+#: includes/storage/class-swpb-storage.php:200
+msgid "The storage may be full."
+msgstr "Lagringen kan være full."
+
+#. translators: 1: service name, 2: HTTP status, 3: error detail
+#: includes/storage/class-swpb-storage.php:204
+#, php-format
+msgid "%1$s returned HTTP %2$d: %3$s"
+msgstr "%1$s returnerte HTTP %2$d: %3$s"
+
+#: includes/storage/class-swpb-storage.php:211
+msgid "Could not read the backup file for upload."
+msgstr "Kunne ikke lese sikkerhetskopifilen for opplasting."
+
+#: templates/admin-page.php:21
+#: templates/admin-page.php:73
+msgid "Documentation"
+msgstr "Dokumentasjon"
+
+#: templates/admin-page.php:22
+#: templates/tab-storage.php:228
+msgid "Close"
+msgstr "Lukk"
+
+#: templates/admin-page.php:35
+msgid "Simple backups of your database and files — on this server or in your cloud storage."
+msgstr "Enkle sikkerhetskopier av databasen og filene dine – på denne serveren eller i skylagringen din."
+
+#: templates/admin-page.php:41
+msgid "Support development by making a donation."
+msgstr "Støtt utviklingen med en donasjon."
+
+#: templates/admin-page.php:42
+msgid "Donate"
+msgstr "Doner"
+
+#: templates/admin-page.php:48
+msgid "seljeBackup sections"
+msgstr "seljeBackup-seksjoner"
+
+#: templates/admin-page.php:70
+msgid "-FROM THE DEVELOPER-"
+msgstr "-FRA UTVIKLEREN-"
+
+#: templates/admin-page.php:72
+msgid "Developer webpage"
+msgstr "Utviklerens nettside"
+
+#: templates/admin-page.php:76
+msgid "Other plugins"
+msgstr "Andre utvidelser"
+
+#: templates/admin-page.php:78
+msgid "seljeDrive Document Library for Google Drive"
+msgstr "seljeDrive Document Library for Google Drive"
+
+#: templates/admin-page.php:79
+msgid "seljeVisitorsFlags"
+msgstr "seljeVisitorsFlags"
+
+#: templates/admin-page.php:82
+msgid "Other software"
+msgstr "Annen programvare"
+
+#: templates/admin-page.php:84
+msgid "Leagues 4 Friends - Run any league or tournament with your friends or foes"
+msgstr "Leagues 4 Friends – arranger hvilken som helst liga eller turnering med venner og uvenner"
+
+#: templates/admin-page.php:85
+msgid "sTimeFlow - timeline builder"
+msgstr "sTimeFlow – tidslinjeverktøy"
+
+#: templates/admin-page.php:86
+msgid "skrivline - your notetaking app"
+msgstr "skrivline – notatappen din"
+
+#: templates/admin-page.php:89
+msgid "Contact"
+msgstr "Kontakt"
+
+#: templates/admin-page.php:91
+msgid "Discord"
+msgstr "Discord"
+
+#: templates/admin-page.php:92
+msgid "seljeSoft"
+msgstr "seljeSoft"
+
+#: templates/admin-page.php:95
+msgid "Visit our vacation homes"
+msgstr "Besøk feriehusene våre"
+
+#: templates/admin-page.php:97
+msgid "Sansel Rental - your vacation homes in Norway and Spain"
+msgstr "Sansel Rental – feriehusene dine i Norge og Spania"
+
+#: templates/tab-backups.php:16
+msgid "Create your first backup"
+msgstr "Lag din første sikkerhetskopi"
+
+#: templates/tab-backups.php:22
+msgid "Date"
+msgstr "Dato"
+
+#: templates/tab-backups.php:23
+msgid "Type"
+msgstr "Type"
+
+#: templates/tab-backups.php:24
+msgid "Size"
+msgstr "Størrelse"
+
+#: templates/tab-backups.php:25
+#: templates/tab-dashboard.php:130
+msgid "Stored in"
+msgstr "Lagret i"
+
+#: templates/tab-backups.php:26
+#: templates/tab-storage.php:30
+msgid "Actions"
+msgstr "Handlinger"
+
+#: templates/tab-backups.php:38
+msgid "manual"
+msgstr "manuell"
+
+#: templates/tab-backups.php:39
+msgid "scheduled"
+msgstr "planlagt"
+
+#: templates/tab-backups.php:40
+msgid "remote"
+msgstr "fjernstyrt"
+
+#: templates/tab-backups.php:50
+msgid "This server"
+msgstr "Denne serveren"
+
+#: templates/tab-backups.php:61
+msgid "warnings"
+msgstr "advarsler"
+
+#: templates/tab-backups.php:70
+#: templates/tab-settings.php:73
+msgid "Files"
+msgstr "Filer"
+
+#: templates/tab-backups.php:76
+msgid "Log"
+msgstr "Logg"
+
+#: templates/tab-backups.php:81
+msgid "Delete this backup?"
+msgstr "Slette denne sikkerhetskopien?"
+
+#: templates/tab-backups.php:85
+msgid "Delete"
+msgstr "Slett"
+
+#: templates/tab-backups.php:87
+msgid "also from cloud"
+msgstr "også fra skyen"
+
+#. translators: %s: folder path
+#: templates/tab-backups.php:101
+#, php-format
+msgid "Backups on this server are stored in %s (protected from web access)."
+msgstr "Sikkerhetskopier på denne serveren lagres i %s (beskyttet mot tilgang fra nettet)."
+
+#: templates/tab-backups.php:110
+msgid "How do I restore or rebuild my site from a backup?"
+msgstr "Hvordan gjenoppretter eller gjenoppbygger jeg nettstedet fra en sikkerhetskopi?"
+
+#: templates/tab-backups.php:112
+#, fuzzy
+msgid "Every backup is two ordinary files, so no plugin is needed to restore it: …_database.sql.gz (all posts, pages, settings, users, orders) and …_files.zip (wp-content with themes, plugins and uploads, plus wp-config.php without its security keys, and .htaccess)."
+msgstr "Hver sikkerhetskopi består av to vanlige filer, så du trenger ingen utvidelse for å gjenopprette: …_database.sql.gz (alle innlegg, sider, innstillinger, brukere, bestillinger) og …_files.zip (wp-content med temaer, utvidelser og opplastinger, pluss wp-config.php uten sikkerhetsnøklene, og .htaccess)."
+
+#: templates/tab-backups.php:114
+msgid "What you need"
+msgstr "Dette trenger du"
+
+#: templates/tab-backups.php:116
+msgid "Both backup files: download them here, or from your cloud storage (for example Dropbox → Apps → <App folder name> → <site>)."
+msgstr "Begge sikkerhetskopifilene: last dem ned her eller fra skylagringen din (for eksempel Dropbox → Apps → <App folder name> → <nettsted>)."
+
+#: templates/tab-backups.php:117
+msgid "Access to your hosting: a file manager or FTP/SFTP, and phpMyAdmin (or your host's database tool)."
+msgstr "Tilgang til webhotellet ditt: en filbehandler eller FTP/SFTP, og phpMyAdmin (eller vertens databaseverktøy)."
+
+#: templates/tab-backups.php:118
+msgid "For a full rebuild: WordPress itself from wordpress.org. The WordPress core folders (wp-admin and wp-includes) are not in the backup by default because they are the same for every site and can always be downloaded again."
+msgstr "For full gjenoppbygging: selve WordPress fra wordpress.org. WordPress-kjernemappene (wp-admin og wp-includes) er ikke med i sikkerhetskopien som standard, fordi de er like for alle nettsteder og alltid kan lastes ned på nytt."
+
+#: templates/tab-backups.php:121
+msgid "A. Quick restore — WordPress still runs on the same site"
+msgstr "A. Rask gjenoppretting – WordPress kjører fortsatt på samme nettsted"
+
+#: templates/tab-backups.php:123
+msgid "Make a new backup first, so you can go back if needed."
+msgstr "Ta en ny sikkerhetskopi først, så du kan gå tilbake om nødvendig."
+
+#: templates/tab-backups.php:124
+msgid "Database: open phpMyAdmin, select the site's database, choose Import, pick the …_database.sql.gz file (no need to unzip it) and click Import/Go. The WordPress tables are replaced with the ones from the backup."
+msgstr "Database: åpne phpMyAdmin, velg nettstedets database, velg Import, velg filen …_database.sql.gz (du trenger ikke pakke den ut) og klikk Import/Go. WordPress-tabellene erstattes med dem fra sikkerhetskopien."
+
+#: templates/tab-backups.php:125
+msgid "Files (only if files are broken or missing): unzip …_files.zip on your computer and upload the wp-content folder to the WordPress folder on the server, replacing the existing files."
+msgstr "Filer (bare hvis filer er ødelagt eller mangler): pakk ut …_files.zip på datamaskinen din og last opp wp-content-mappen til WordPress-mappen på serveren, slik at de eksisterende filene erstattes."
+
+#: templates/tab-backups.php:126
+msgid "Log in again (users and passwords are as they were in the backup), go to Settings → Permalinks and click Save, then clear any cache plugin."
+msgstr "Logg inn på nytt (brukere og passord er slik de var i sikkerhetskopien), gå til Innstillinger → Permalenker og klikk Lagre, og tøm deretter eventuelle hurtigbuffer-utvidelser."
+
+#: templates/tab-backups.php:129
+msgid "B. Full rebuild — empty hosting account, new server or new address"
+msgstr "B. Full gjenoppbygging – tom webhotellkonto, ny server eller ny adresse"
+
+#: templates/tab-backups.php:131
+msgid "Unzip …_files.zip on your computer and open seljebackup-manifest.json. Note the WordPress version, the table prefix and the old site address."
+msgstr "Pakk ut …_files.zip på datamaskinen din og åpne seljebackup-manifest.json. Noter WordPress-versjonen, tabellprefikset og den gamle nettstedsadressen."
+
+#: templates/tab-backups.php:132
+msgid "Download WordPress from wordpress.org (preferably the same version as in the manifest: wordpress.org/download/releases). Upload the contents of its \"wordpress\" folder to your web folder (often public_html). Do not run the WordPress installer."
+msgstr "Last ned WordPress fra wordpress.org (helst samme versjon som i manifestet: wordpress.org/download/releases). Last opp innholdet i «wordpress»-mappen til webmappen din (ofte public_html). Ikke kjør WordPress-installasjonen."
+
+#: templates/tab-backups.php:133
+msgid "Upload from the unzipped backup: the wp-content folder (replace the one that came with WordPress), and wp-config.php and .htaccess into the same folder as wp-admin."
+msgstr "Last opp fra den utpakkede sikkerhetskopien: wp-content-mappen (erstatt den som fulgte med WordPress), og wp-config.php og .htaccess til samme mappe som wp-admin."
+
+#: templates/tab-backups.php:134
+#, fuzzy
+msgid "Create an empty database and a database user in your hosting control panel. If the database name, user, password or server differ from the old site, change DB_NAME, DB_USER, DB_PASSWORD and DB_HOST in wp-config.php. Do not change $table_prefix. Backups never contain the real security keys: replace the eight lines that say \"put your unique phrase here\" with new ones from api.wordpress.org/secret-key/1.1/salt (if you skip this, WordPress creates keys by itself)."
+msgstr "Opprett en tom database og en databasebruker i kontrollpanelet til webhotellet. Hvis databasenavn, bruker, passord eller server er annerledes enn på det gamle nettstedet, endrer du DB_NAME, DB_USER, DB_PASSWORD og DB_HOST i wp-config.php. Ikke endre $table_prefix. Sikkerhetskopier inneholder aldri de ekte sikkerhetsnøklene: erstatt de åtte linjene med «put your unique phrase here» med nye fra api.wordpress.org/secret-key/1.1/salt (hopper du over dette, lager WordPress nøkler selv)."
+
+#: templates/tab-backups.php:135
+msgid "Import …_database.sql.gz into the new database with phpMyAdmin (Import). If the file is larger than phpMyAdmin allows, use your host's import tool, or SSH:"
+msgstr "Importer …_database.sql.gz til den nye databasen med phpMyAdmin (Import). Hvis filen er større enn phpMyAdmin tillater, bruker du vertens importverktøy eller SSH:"
+
+#: templates/tab-backups.php:138
+msgid "Moving to a new address? Replace the old address with the new one using WP-CLI or a search-and-replace plugin (for example Better Search Replace). Never use find/replace in the .sql file itself: WordPress stores some settings in a format that breaks when text lengths change."
+msgstr "Flytter du til en ny adresse? Erstatt den gamle adressen med den nye med WP-CLI eller en søk-og-erstatt-utvidelse (for eksempel Better Search Replace). Bruk aldri søk/erstatt i selve .sql-filen: WordPress lagrer noen innstillinger i et format som ødelegges når tekstlengder endres."
+
+#: templates/tab-backups.php:141
+#, fuzzy
+msgid "Log in at /wp-admin with a user from the backup (everyone has to log in again because the security keys are new), go to Settings → Permalinks and click Save, clear caches, and check a few pages and images."
+msgstr "Logg inn på /wp-admin med en bruker fra sikkerhetskopien (alle må logge inn på nytt fordi sikkerhetsnøklene er nye), gå til Innstillinger → Permalenker og klikk Lagre, tøm hurtigbuffere, og sjekk noen sider og bilder."
+
+#: templates/tab-backups.php:142
+#, fuzzy
+msgid "In seljeBackup → Storage, connect each storage again (or enter its password again): saved connections are protected with the old security keys and cannot be read on the rebuilt site."
+msgstr "I seljeBackup → Lagring kobler du til hvert lagringssted på nytt (eller skriver inn passordet på nytt): lagrede tilkoblinger er beskyttet med de gamle sikkerhetsnøklene og kan ikke leses på det gjenoppbygde nettstedet."
+
+#: templates/tab-backups.php:144
+msgid "If \"Files\" was set to \"The entire WordPress folder\" in Settings, WordPress itself is already in the zip: skip step 2 and upload everything from the zip."
+msgstr "Hvis «Filer» var satt til «Hele WordPress-mappen» i Innstillinger, er WordPress allerede med i zip-filen: hopp over steg 2 og last opp alt fra zip-filen."
+
+#: templates/tab-backups.php:146
+msgid "If something goes wrong"
+msgstr "Hvis noe går galt"
+
+#: templates/tab-backups.php:148
+msgid "\"Error establishing a database connection\": the database details in wp-config.php do not match the new database (step B4)."
+msgstr "«Error establishing a database connection»: databaseopplysningene i wp-config.php stemmer ikke med den nye databasen (steg B4)."
+
+#: templates/tab-backups.php:149
+msgid "Only the front page works, other pages show \"Not found\": go to Settings → Permalinks and click Save, or upload .htaccess again."
+msgstr "Bare forsiden fungerer, og andre sider viser «Ikke funnet»: gå til Innstillinger → Permalenker og klikk Lagre, eller last opp .htaccess på nytt."
+
+#: templates/tab-backups.php:150
+msgid "Images are missing: the wp-content/uploads folder was not uploaded completely."
+msgstr "Bilder mangler: mappen wp-content/uploads ble ikke lastet opp fullstendig."
+
+#: templates/tab-backups.php:151
+msgid "The site redirects to the old address: the search-and-replace in step B6 was not done (or not for all tables)."
+msgstr "Nettstedet videresender til den gamle adressen: søk-og-erstatt i steg B6 ble ikke gjort (eller ikke for alle tabeller)."
+
+#: templates/tab-backups.php:152
+msgid "The import stops or times out: use the host's import tool or the SSH command in step B5."
+msgstr "Importen stopper eller får tidsavbrudd: bruk vertens importverktøy eller SSH-kommandoen i steg B5."
+
+#: templates/tab-dashboard.php:18
+msgid "Welcome! Set up backups in three quick choices"
+msgstr "Velkommen! Sett opp sikkerhetskopiering med tre raske valg"
+
+#: templates/tab-dashboard.php:24
+msgid "What should be backed up?"
+msgstr "Hva skal sikkerhetskopieres?"
+
+#: templates/tab-dashboard.php:25
+msgid "Everything: database + files (recommended)"
+msgstr "Alt: database + filer (anbefalt)"
+
+#: templates/tab-dashboard.php:26
+msgid "Database only (posts, pages, settings, users — small and fast)"
+msgstr "Kun database (innlegg, sider, innstillinger, brukere – lite og raskt)"
+
+#: templates/tab-dashboard.php:30
+msgid "How often?"
+msgstr "Hvor ofte?"
+
+#: templates/tab-dashboard.php:31
+msgid "Every day (recommended)"
+msgstr "Hver dag (anbefalt)"
+
+#: templates/tab-dashboard.php:32
+#: templates/tab-settings.php:25
+msgid "Every week"
+msgstr "Hver uke"
+
+#: templates/tab-dashboard.php:33
+msgid "Only when I click \"Back up now\""
+msgstr "Bare når jeg klikker «Ta sikkerhetskopi nå»"
+
+#: templates/tab-dashboard.php:37
+msgid "Where should backups be kept?"
+msgstr "Hvor skal sikkerhetskopiene oppbevares?"
+
+#: templates/tab-dashboard.php:38
+msgid "On this server only (you can add cloud storage later)"
+msgstr "Bare på denne serveren (du kan legge til skylagring senere)"
+
+#: templates/tab-dashboard.php:44
+msgid "A copy outside this server protects you if the server is hacked or the host fails."
+msgstr "En kopi utenfor denne serveren beskytter deg hvis serveren blir hacket eller verten svikter."
+
+#: templates/tab-dashboard.php:47
+msgid "Save and continue"
+msgstr "Lagre og fortsett"
+
+#: templates/tab-dashboard.php:57
+msgid "Back up now"
+msgstr "Ta sikkerhetskopi nå"
+
+#: templates/tab-dashboard.php:60
+msgid "Backup type"
+msgstr "Type sikkerhetskopi"
+
+#: templates/tab-dashboard.php:67
+msgid "Creates two files: one for the database (.sql.gz) and one for your files (.zip)."
+msgstr "Lager to filer: én for databasen (.sql.gz) og én for filene dine (.zip)."
+
+#: templates/tab-dashboard.php:77
+msgid "Cancel backup"
+msgstr "Avbryt sikkerhetskopieringen"
+
+#: templates/tab-dashboard.php:85
+#: templates/tab-storage.php:28
+msgid "Status"
+msgstr "Status"
+
+#: templates/tab-dashboard.php:89
+msgid "Last backup"
+msgstr "Siste sikkerhetskopi"
+
+#. translators: 1: date, 2: relative time, 3: backup type, 4: size
+#: templates/tab-dashboard.php:96
+#, php-format
+msgid "%1$s (%2$s ago) — %3$s, %4$s"
+msgstr "%1$s (for %2$s siden) – %3$s, %4$s"
+
+#: templates/tab-dashboard.php:104
+msgid "with warnings"
+msgstr "med advarsler"
+
+#: templates/tab-dashboard.php:107
+msgid "No backups yet"
+msgstr "Ingen sikkerhetskopier ennå"
+
+#. translators: %s: error message
+#: templates/tab-dashboard.php:114
+#, php-format
+msgid "The most recent attempt failed: %s"
+msgstr "Det siste forsøket mislyktes: %s"
+
+#: templates/tab-dashboard.php:123
+msgid "Schedule"
+msgstr "Tidsplan"
+
+#: templates/tab-dashboard.php:126
+msgid "Change"
+msgstr "Endre"
+
+#. translators: %d: number of backups kept
+#: templates/tab-dashboard.php:135
+#, php-format
+msgid "This server (keeps the last %d backup)"
+msgid_plural "This server (keeps the last %d backups)"
+msgstr[0] "Denne serveren (beholder siste %d sikkerhetskopi)"
+msgstr[1] "Denne serveren (beholder de siste %d sikkerhetskopiene)"
+
+#: templates/tab-dashboard.php:151
+msgid "ready"
+msgstr "klar"
+
+#: templates/tab-dashboard.php:153
+msgid "paused"
+msgstr "satt på pause"
+
+#: templates/tab-dashboard.php:155
+msgid "not connected"
+msgstr "ikke tilkoblet"
+
+#: templates/tab-dashboard.php:161
+msgid "Tip: add cloud storage so a copy survives if this server fails."
+msgstr "Tips: legg til skylagring, så en kopi overlever hvis denne serveren svikter."
+
+#: templates/tab-dashboard.php:162
+#: templates/tab-storage.php:87
+msgid "Add storage"
+msgstr "Legg til lagring"
+
+#: templates/tab-dashboard.php:173
+msgid "What takes up space?"
+msgstr "Hva tar opp plass?"
+
+#: templates/tab-dashboard.php:174
+msgid "Measures your site's folders, largest files and database tables, and shows what goes into your backups. Nothing is changed or deleted — you only choose what to skip."
+msgstr "Måler nettstedets mapper, største filer og databasetabeller, og viser hva som tas med i sikkerhetskopiene. Ingenting endres eller slettes – du velger bare hva som skal hoppes over."
+
+#: templates/tab-dashboard.php:176
+msgid "Analyze now"
+msgstr "Analyser nå"
+
+#: templates/tab-dashboard.php:185
+msgid "System check"
+msgstr "Systemsjekk"
+
+#: templates/tab-dashboard.php:198
+msgid "Test background processing"
+msgstr "Test bakgrunnsprosessering"
+
+#: templates/tab-remote.php:18
+msgid "Connect a dashboard"
+msgstr "Koble til et dashbord"
+
+#: templates/tab-remote.php:19
+msgid "Let your own dashboard (or any tool) start backups and see their status. Create an API key and paste the connection string into your dashboard — that is all it needs."
+msgstr "La ditt eget dashbord (eller et hvilket som helst verktøy) starte sikkerhetskopier og se statusen deres. Opprett en API-nøkkel og lim inn tilkoblingsstrengen i dashbordet – det er alt det trenger."
+
+#: templates/tab-remote.php:22
+msgid "This site does not use HTTPS. The API key would be sent unencrypted — enable HTTPS before using remote access."
+msgstr "Dette nettstedet bruker ikke HTTPS. API-nøkkelen ville blitt sendt ukryptert – aktiver HTTPS før du bruker fjerntilgang."
+
+#: templates/tab-remote.php:27
+msgid "Copy these now — the key is shown only once."
+msgstr "Kopier disse nå – nøkkelen vises bare én gang."
+
+#: templates/tab-remote.php:28
+msgid "Connection string (site address + key in one):"
+msgstr "Tilkoblingsstreng (nettstedsadresse + nøkkel i ett):"
+
+#: templates/tab-remote.php:33
+msgid "Or separately — API address:"
+msgstr "Eller hver for seg – API-adresse:"
+
+#: templates/tab-remote.php:38
+msgid "API key:"
+msgstr "API-nøkkel:"
+
+#. translators: 1: key hint, 2: date, 3: last used
+#: templates/tab-remote.php:53
+#, php-format
+msgid "Active key %1$s, created %2$s. Last used: %3$s."
+msgstr "Aktiv nøkkel %1$s, opprettet %2$s. Sist brukt: %3$s."
+
+#. translators: %s: time span, e.g. "5 minutes"
+#: templates/tab-remote.php:58
+#, php-format
+msgid "%s ago"
+msgstr "for %s siden"
+
+#: templates/tab-remote.php:59
+msgid "never"
+msgstr "aldri"
+
+#: templates/tab-remote.php:63
+msgid "Create a new key? The old key stops working immediately."
+msgstr "Opprette en ny nøkkel? Den gamle nøkkelen slutter å virke umiddelbart."
+
+#: templates/tab-remote.php:63
+msgid "Create new key"
+msgstr "Opprett ny nøkkel"
+
+#: templates/tab-remote.php:64
+msgid "Revoke the API key? Connected dashboards lose access."
+msgstr "Trekke tilbake API-nøkkelen? Tilkoblede dashbord mister tilgangen."
+
+#: templates/tab-remote.php:64
+msgid "Revoke key"
+msgstr "Trekk tilbake nøkkel"
+
+#: templates/tab-remote.php:66
+msgid "Create API key"
+msgstr "Opprett API-nøkkel"
+
+#: templates/tab-remote.php:71
+msgid "API reference for developers"
+msgstr "API-referanse for utviklere"
+
+#: templates/tab-remote.php:72
+msgid "Send the key in the header \"Authorization: Bearer <key>\" (or \"X-SWPB-Key: <key>\" if your host strips Authorization headers). A WordPress Application Password of an administrator also works."
+msgstr "Send nøkkelen i headeren «Authorization: Bearer <key>» (eller «X-SWPB-Key: <key>» hvis verten din fjerner Authorization-headere). Et applikasjonspassord (Application Password) for en administrator fungerer også."
+
+#: templates/tab-remote.php:75
+msgid "Health (ok / warning / error), last backup, running job, next scheduled run, storage status."
+msgstr "Helse (ok / warning / error), siste sikkerhetskopi, jobb som kjører, neste planlagte kjøring, lagringsstatus."
+
+#: templates/tab-remote.php:76
+msgid "Start a backup. Optional JSON body: {\"type\": \"full\" | \"database\" | \"files\"}. Returns 202, or 409 if one is already running."
+msgstr "Start en sikkerhetskopiering. Valgfri JSON-body: {\"type\": \"full\" | \"database\" | \"files\"}. Returnerer 202, eller 409 hvis en allerede kjører."
+
+#: templates/tab-remote.php:77
+msgid "Progress of the current/last backup (poll every few seconds)."
+msgstr "Fremdrift for den nåværende/siste sikkerhetskopien (spør med noen sekunders mellomrom)."
+
+#: templates/tab-remote.php:78
+msgid "List of backups with sizes and where they are stored."
+msgstr "Liste over sikkerhetskopier med størrelser og hvor de er lagret."
+
+#: templates/tab-remote.php:81
+msgid "Example:"
+msgstr "Eksempel:"
+
+#: templates/tab-remote.php:86
+msgid "The connection string is \"swpb1:\" followed by base64url-encoded JSON: {\"url\": \"<API address>\", \"key\": \"<API key>\", \"site\": \"<site name>\"}."
+msgstr "Tilkoblingsstrengen er «swpb1:» etterfulgt av base64url-kodet JSON: {\"url\": \"<API-adresse>\", \"key\": \"<API-nøkkel>\", \"site\": \"<nettstedsnavn>\"}."
+
+#: templates/tab-remote.php:92
+msgid "Webhook (optional)"
+msgstr "Webhook (valgfritt)"
+
+#: templates/tab-remote.php:93
+msgid "Your dashboard can be told when a backup finishes or fails, instead of asking repeatedly. We send a JSON POST signed with HMAC-SHA256 in the X-SWPB-Signature header."
+msgstr "Dashbordet ditt kan få beskjed når en sikkerhetskopiering fullføres eller mislykkes, i stedet for å spørre gjentatte ganger. Vi sender en JSON POST signert med HMAC-SHA256 i headeren X-SWPB-Signature."
+
+#: templates/tab-remote.php:98
+msgid "Save webhook"
+msgstr "Lagre webhook"
+
+#: templates/tab-remote.php:101
+msgid "Signing secret:"
+msgstr "Signeringshemmelighet:"
+
+#: templates/tab-remote.php:111
+msgid "Cron URL (makes schedules reliable)"
+msgstr "Cron-URL (gjør tidsplanene pålitelige)"
+
+#: templates/tab-remote.php:112
+msgid "WordPress only runs scheduled tasks when someone visits the site. On quiet sites, add this address to a free service such as cron-job.org (every 5–15 minutes), or to your host's cron jobs. It only starts due backups and continues running ones."
+msgstr "WordPress kjører bare planlagte oppgaver når noen besøker nettstedet. På rolige nettsteder kan du legge denne adressen inn i en gratis tjeneste som cron-job.org (hvert 5.–15. minutt), eller i vertens cron-jobber. Den starter bare sikkerhetskopier som skal kjøres, og fortsetter dem som pågår."
+
+#: templates/tab-remote.php:119
+msgid "Create a new cron URL"
+msgstr "Opprett en ny cron-URL"
+
+#: templates/tab-settings.php:18
+msgid "Automatic backups"
+msgstr "Automatiske sikkerhetskopier"
+
+#: templates/tab-settings.php:21
+msgid "How often"
+msgstr "Hvor ofte"
+
+#: templates/tab-settings.php:24
+msgid "Every day"
+msgstr "Hver dag"
+
+#: templates/tab-settings.php:26
+msgid "Every month"
+msgstr "Hver måned"
+
+#: templates/tab-settings.php:27
+msgid "Off (manual only)"
+msgstr "Av (bare manuelt)"
+
+#: templates/tab-settings.php:30
+msgid "at"
+msgstr "kl."
+
+#. translators: %s: timezone name
+#: templates/tab-settings.php:36
+#, php-format
+msgid "Times use the site timezone (%s)."
+msgstr "Tidene bruker nettstedets tidssone (%s)."
+
+#: templates/tab-settings.php:42
+msgid "Day (weekly)"
+msgstr "Dag (ukentlig)"
+
+#: templates/tab-settings.php:52
+msgid "Day of month (monthly)"
+msgstr "Dag i måneden (månedlig)"
+
+#: templates/tab-settings.php:56
+msgid "Automatic backups include"
+msgstr "Automatiske sikkerhetskopier omfatter"
+
+#: templates/tab-settings.php:70
+msgid "What to back up"
+msgstr "Hva som skal sikkerhetskopieres"
+
+#: templates/tab-settings.php:76
+msgid "wp-content + wp-config.php and .htaccess (recommended — themes, plugins, uploads)"
+msgstr "wp-content + wp-config.php og .htaccess (anbefalt – temaer, utvidelser, opplastinger)"
+
+#: templates/tab-settings.php:78
+msgid "The entire WordPress folder (also WordPress core files and anything else in the folder)"
+msgstr "Hele WordPress-mappen (også WordPress-kjernefiler og alt annet i mappen)"
+
+#: templates/tab-settings.php:79
+#, fuzzy
+msgid "wp-config.php is always backed up without its security keys and salts (they are replaced with placeholders), so they never leave this server."
+msgstr "wp-config.php sikkerhetskopieres alltid uten sikkerhetsnøkler og salter (de erstattes med plassholdere), så de forlater aldri denne serveren."
+
+#: templates/tab-settings.php:83
+msgid "Skip"
+msgstr "Hopp over"
+
+#: templates/tab-settings.php:87
+msgid "Cache folders and other backup plugins' backups (recommended)"
+msgstr "Hurtigbuffermapper og sikkerhetskopier fra andre utvidelser (anbefalt)"
+
+#: templates/tab-settings.php:90
+msgid "Developer folders (.git, node_modules)"
+msgstr "Utviklermapper (.git, node_modules)"
+
+#: templates/tab-settings.php:94
+msgid "Also skip"
+msgstr "Hopp også over"
+
+#: templates/tab-settings.php:97
+msgid "One path per line, relative to the WordPress folder. Wildcards (*) are allowed."
+msgstr "Én sti per linje, relativt til WordPress-mappen. Jokertegn (*) er tillatt."
+
+#: templates/tab-settings.php:101
+msgid "Skip files larger than"
+msgstr "Hopp over filer større enn"
+
+#: templates/tab-settings.php:104
+msgid "0 = no limit."
+msgstr "0 = ingen grense."
+
+#. translators: %s: table prefix
+#: templates/tab-settings.php:115
+#, php-format
+msgid "Include tables that do not start with \"%s\" (other applications sharing this database)"
+msgstr "Ta med tabeller som ikke begynner med «%s» (andre programmer som deler denne databasen)"
+
+#: templates/tab-settings.php:120
+msgid "Skip tables"
+msgstr "Hopp over tabeller"
+
+#: templates/tab-settings.php:123
+msgid "One full table name per line, e.g. large log tables you don't need."
+msgstr "Ett fullt tabellnavn per linje, f.eks. store loggtabeller du ikke trenger."
+
+#: templates/tab-settings.php:131
+msgid "Keeping backups and notifications"
+msgstr "Oppbevaring og varsler"
+
+#: templates/tab-settings.php:134
+msgid "Keep on this server"
+msgstr "Behold på denne serveren"
+
+#: templates/tab-settings.php:137
+msgid "most recent backups"
+msgstr "siste sikkerhetskopier"
+
+#: templates/tab-settings.php:138
+msgid "0 = remove the local copy as soon as it is safely uploaded to cloud storage (saves disk space). How many to keep in the cloud is set per storage."
+msgstr "0 = fjern den lokale kopien så snart den er trygt lastet opp til skylagring (sparer diskplass). Hvor mange som beholdes i skyen, stilles inn per lagringssted."
+
+#: templates/tab-settings.php:142
+msgid "Email me"
+msgstr "Send meg e-post"
+
+#: templates/tab-settings.php:145
+msgid "Only when something goes wrong"
+msgstr "Bare når noe går galt"
+
+#: templates/tab-settings.php:146
+msgid "After every backup"
+msgstr "Etter hver sikkerhetskopi"
+
+#: templates/tab-settings.php:147
+msgid "Never"
+msgstr "Aldri"
+
+#: templates/tab-settings.php:152
+msgid "Email address"
+msgstr "E-postadresse"
+
+#: templates/tab-settings.php:155
+msgid "Leave empty to use the site admin email. Separate several addresses with commas."
+msgstr "La stå tomt for å bruke nettstedets administrator-e-post. Skill flere adresser med komma."
+
+#: templates/tab-settings.php:164
+msgid "Advanced"
+msgstr "Avansert"
+
+#: templates/tab-settings.php:167
+msgid "Low-impact mode"
+msgstr "Skånsom modus"
+
+#: templates/tab-settings.php:170
+msgid "Off — finish as fast as possible"
+msgstr "Av – bli ferdig så raskt som mulig"
+
+#: templates/tab-settings.php:171
+msgid "Light — pause 5 seconds between steps"
+msgstr "Lett – pause på 5 sekunder mellom stegene"
+
+#: templates/tab-settings.php:172
+msgid "Medium — pause 15 seconds between steps"
+msgstr "Middels – pause på 15 sekunder mellom stegene"
+
+#: templates/tab-settings.php:173
+msgid "Gentle — pause 30 seconds between steps"
+msgstr "Skånsom – pause på 30 sekunder mellom stegene"
+
+#: templates/tab-settings.php:175
+msgid "Gives the server a break between backup steps, so busy or low-cost hosting stays responsive and CPU limits are not hit. Backups of large sites take longer; small sites that finish in one step are not affected. The pause uses no CPU."
+msgstr "Gir serveren en pause mellom stegene i sikkerhetskopieringen, slik at travle eller rimelige webhotell holder seg responsive og CPU-grensene ikke nås. Sikkerhetskopier av store nettsteder tar lengre tid; små nettsteder som blir ferdige i ett steg, påvirkes ikke. Pausen bruker ingen CPU."
+
+#: templates/tab-settings.php:179
+msgid "Time per step"
+msgstr "Tid per steg"
+
+#: templates/tab-settings.php:182
+msgid "seconds"
+msgstr "sekunder"
+
+#: templates/tab-settings.php:183
+msgid "Backups run in short steps so hosting time limits are never hit. Lower this if backups fail with \"stopped by the server\". It is automatically reduced after a failed step."
+msgstr "Sikkerhetskopier kjøres i korte steg, så tidsgrensene hos verten aldri nås. Senk denne hvis sikkerhetskopier mislykkes med «stoppet av serveren». Den senkes automatisk etter et mislykket steg."
+
+#: templates/tab-settings.php:187
+msgid "Split files archive every"
+msgstr "Del filarkivet i deler på"
+
+#: templates/tab-settings.php:190
+msgid "0 = one single .zip file (recommended). Set e.g. 2000 if your storage has a maximum file size. Each part is a complete, separate zip file."
+msgstr "0 = én enkelt .zip-fil (anbefalt). Sett f.eks. 2000 hvis lagringen din har en maksimal filstørrelse. Hver del er en fullstendig, separat zip-fil."
+
+#: templates/tab-settings.php:197
+msgid "Save settings"
+msgstr "Lagre innstillinger"
+
+#: templates/tab-storage.php:21
+msgid "Every backup is kept on this server. Add one or more destinations below to also keep a copy somewhere else — this is what saves you if the server itself fails."
+msgstr "Hver sikkerhetskopi beholdes på denne serveren. Legg til ett eller flere lagringssteder nedenfor for også å ha en kopi et annet sted – det er dette som redder deg hvis selve serveren svikter."
+
+#: templates/tab-storage.php:27
+#: templates/tab-storage.php:171
+msgid "Name"
+msgstr "Navn"
+
+#: templates/tab-storage.php:29
+msgid "Keeps"
+msgstr "Beholder"
+
+#: templates/tab-storage.php:47
+msgid "Paused"
+msgstr "Satt på pause"
+
+#: templates/tab-storage.php:49
+#: templates/tab-storage.php:240
+msgid "Connected"
+msgstr "Tilkoblet"
+
+#: templates/tab-storage.php:49
+msgid "Ready"
+msgstr "Klar"
+
+#: templates/tab-storage.php:51
+msgid "Not connected"
+msgstr "Ikke tilkoblet"
+
+#: templates/tab-storage.php:51
+msgid "Incomplete"
+msgstr "Ufullstendig"
+
+#. translators: %d: number of backups
+#: templates/tab-storage.php:60
+#, php-format
+msgid "last %d backup"
+msgid_plural "last %d backups"
+msgstr[0] "siste %d sikkerhetskopi"
+msgstr[1] "siste %d sikkerhetskopier"
+
+#: templates/tab-storage.php:63
+msgid "all backups"
+msgstr "alle sikkerhetskopier"
+
+#: templates/tab-storage.php:67
+msgid "Edit"
+msgstr "Rediger"
+
+#: templates/tab-storage.php:68
+#: templates/tab-storage.php:247
+msgid "Test connection"
+msgstr "Test tilkoblingen"
+
+#: templates/tab-storage.php:74
+msgid "Disconnect"
+msgstr "Koble fra"
+
+#: templates/tab-storage.php:76
+#: templates/tab-storage.php:243
+msgid "Connect"
+msgstr "Koble til"
+
+#. translators: %s: storage name
+#: templates/tab-storage.php:112
+#, php-format
+msgid "Edit: %s"
+msgstr "Rediger: %s"
+
+#. translators: %s: storage type
+#: templates/tab-storage.php:114
+#, php-format
+msgid "Add %s"
+msgstr "Legg til %s"
+
+#: templates/tab-storage.php:119
+msgid "Setup guide"
+msgstr "Oppsettsveiledning"
+
+#: templates/tab-storage.php:190
+msgid "Yes"
+msgstr "Ja"
+
+#: templates/tab-storage.php:199
+msgid "•••••••• (saved — leave empty to keep)"
+msgstr "•••••••• (lagret – la stå tomt for å beholde)"
+
+#: templates/tab-storage.php:212
+msgid "Keep"
+msgstr "Behold"
+
+#: templates/tab-storage.php:215
+msgid "most recent backups here (0 = keep all)."
+msgstr "siste sikkerhetskopier her (0 = behold alle)."
+
+#: templates/tab-storage.php:219
+msgid "Active"
+msgstr "Aktiv"
+
+#: templates/tab-storage.php:221
+msgid "Upload new backups to this storage"
+msgstr "Last opp nye sikkerhetskopier til dette lagringsstedet"
+
+#: templates/tab-storage.php:227
+msgid "Save"
+msgstr "Lagre"
+
+#: templates/tab-storage.php:241
+msgid "Reconnect"
+msgstr "Koble til på nytt"
+
+#: templates/tab-storage.php:249
+msgid "Remove this storage? Backups already stored there are not deleted."
+msgstr "Fjerne dette lagringsstedet? Sikkerhetskopier som allerede er lagret der, slettes ikke."
+
+#: templates/tab-storage.php:252
+msgid "Remove storage"
+msgstr "Fjern lagringssted"
